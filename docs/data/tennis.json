@@ -1,14 +1,14 @@
 {
  "summary": {
-  "generated_at": "2026-11-28T08:03:21.252040",
+  "generated_at": "2026-11-28T17:38:58.066819",
   "version": "tennis-elo-v1",
-  "history_matches": 23612,
+  "history_matches": 23613,
   "backtest": {
-   "matches": 14561,
+   "matches": 14562,
    "weight": 0.0,
-   "accuracy": 0.6193942723714031,
-   "log_loss": 0.6485756924939745,
-   "naive_log_loss": 0.6931471805599452,
+   "accuracy": 0.619420409284439,
+   "log_loss": 0.6485506184534666,
+   "naive_log_loss": 0.6931471805599451,
    "calibration": [
     {
      "predicted": 0.5489725388346743,
@@ -21,9 +21,9 @@
      "n": 4556
     },
     {
-     "predicted": 0.7451267638986102,
-     "observed": 0.6853729181752354,
-     "n": 2762
+     "predicted": 0.7451296795295489,
+     "observed": 0.6854867897213174,
+     "n": 2763
     },
     {
      "predicted": 0.8409507286488062,
@@ -38,84 +38,33 @@
    ]
   },
   "live": {
-   "settled": 928,
-   "pending": 2,
-   "accuracy": 0.646551724137931,
-   "log_loss": 0.6230195026095862
+   "settled": 929,
+   "pending": 0,
+   "accuracy": 0.6469321851453176,
+   "log_loss": 0.6226539784029206
   },
-  "history_to": "2026-11-27T22:05:00",
+  "history_to": "2026-11-28T15:10:00",
   "odds": {
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": true,
    "reason": "",
    "updated_at": "2026-11-28T06:40:36.788997+00:00",
-   "age_hours": 1.3790175119444443,
+   "age_hours": 10.972577172777777,
    "snapshots": 0
   }
  },
- "upcoming": [
+ "upcoming": [],
+ "settled": [
   {
-   "tour": "wta",
    "date": "2026-11-28T16:00:00",
-   "tournament": "IEB+ Argentina Open",
-   "surface": "Hard",
+   "tour": "wta",
    "a": "Varvara Lepchenko",
    "b": "Guiomar Maristany Zuleta De Reales",
-   "a_full": "Varvara Lepchenko",
-   "b_full": "Guiomar Maristany Zuleta De Reales",
    "p_a": 0.2468173478175298,
-   "games": [
-    97,
-    61
-   ],
-   "rating": [
-    1517,
-    1721
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-11-28T06:40:36.788997+00:00",
-   "odds_age_hours": 1.3790175119444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
+   "winner": "Guiomar Maristany Zuleta De Reales",
+   "correct": true,
+   "p_winner": 0.7531826521824703
   },
-  {
-   "tour": "wta",
-   "date": "2026-11-28T18:00:00",
-   "tournament": "IEB+ Argentina Open",
-   "surface": "Hard",
-   "a": "Julia Riera",
-   "b": "Veronika Erjavec",
-   "a_full": "Julia Riera",
-   "b_full": "Veronika Erjavec",
-   "p_a": 0.6513199543860066,
-   "games": [
-    62,
-    87
-   ],
-   "rating": [
-    1660,
-    1535
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-11-28T06:40:36.788997+00:00",
-   "odds_age_hours": 1.3790175119444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  }
- ],
- "settled": [
   {
    "date": "2026-11-27T20:30:00",
    "tour": "wta",
@@ -229,6 +178,16 @@
   {
    "date": "2026-11-24T06:00:00",
    "tour": "wta",
+   "a": "Luna Maria Cinalli",
+   "b": "Guiomar Maristany Zuleta De Reales",
+   "p_a": 0.23178299826861268,
+   "winner": "Guiomar Maristany Zuleta De Reales",
+   "correct": true,
+   "p_winner": 0.7682170017313873
+  },
+  {
+   "date": "2026-11-24T06:00:00",
+   "tour": "wta",
    "a": "Leyre Romero Gormaz",
    "b": "Nadia Podoroska",
    "p_a": 0.6139213130948086,
@@ -245,16 +204,6 @@
    "winner": "Alicia Herrero Linana",
    "correct": true,
    "p_winner": 0.5316421383508556
-  },
-  {
-   "date": "2026-11-24T06:00:00",
-   "tour": "wta",
-   "a": "Luna Maria Cinalli",
-   "b": "Guiomar Maristany Zuleta De Reales",
-   "p_a": 0.23178299826861268,
-   "winner": "Guiomar Maristany Zuleta De Reales",
-   "correct": true,
-   "p_winner": 0.7682170017313873
   },
   {
    "date": "2026-11-24T06:00:00",
@@ -319,22 +268,22 @@
   {
    "date": "2026-11-23T15:00:00",
    "tour": "wta",
-   "a": "Ayana Akli",
-   "b": "Martina Trevisan",
-   "p_a": 0.34686174567359285,
-   "winner": "Martina Trevisan",
-   "correct": true,
-   "p_winner": 0.6531382543264072
-  },
-  {
-   "date": "2026-11-23T15:00:00",
-   "tour": "wta",
    "a": "Carole Monnet",
    "b": "Berta Bonardi",
    "p_a": 0.7049200851673579,
    "winner": "Carole Monnet",
    "correct": true,
    "p_winner": 0.7049200851673579
+  },
+  {
+   "date": "2026-11-23T15:00:00",
+   "tour": "wta",
+   "a": "Ayana Akli",
+   "b": "Martina Trevisan",
+   "p_a": 0.34686174567359285,
+   "winner": "Martina Trevisan",
+   "correct": true,
+   "p_winner": 0.6531382543264072
   },
   {
    "date": "2026-11-22T22:00:00",
@@ -419,22 +368,22 @@
   {
    "date": "2026-11-20T06:00:00",
    "tour": "wta",
+   "a": "Irene Burillo",
+   "b": "Leyre Romero Gormaz",
+   "p_a": 0.36493882768667674,
+   "winner": "Leyre Romero Gormaz",
+   "correct": true,
+   "p_winner": 0.6350611723133233
+  },
+  {
+   "date": "2026-11-20T06:00:00",
+   "tour": "wta",
    "a": "Laura Samson",
    "b": "Rebeka Masarova",
    "p_a": 0.5973758722793017,
    "winner": "Rebeka Masarova",
    "correct": false,
    "p_winner": 0.40262412772069833
-  },
-  {
-   "date": "2026-11-20T06:00:00",
-   "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Daniil Medvedev",
-   "p_a": 0.43838168350398027,
-   "winner": "Daniil Medvedev",
-   "correct": true,
-   "p_winner": 0.5616183164960198
   },
   {
    "date": "2026-11-20T06:00:00",
@@ -448,6 +397,16 @@
   },
   {
    "date": "2026-11-20T06:00:00",
+   "tour": "atp",
+   "a": "Frances Tiafoe",
+   "b": "Daniil Medvedev",
+   "p_a": 0.43838168350398027,
+   "winner": "Daniil Medvedev",
+   "correct": true,
+   "p_winner": 0.5616183164960198
+  },
+  {
+   "date": "2026-11-20T06:00:00",
    "tour": "wta",
    "a": "Valeriya Strakhova",
    "b": "Lucia Bronzetti",
@@ -457,14 +416,24 @@
    "p_winner": 0.5573135036016863
   },
   {
-   "date": "2026-11-20T06:00:00",
-   "tour": "wta",
-   "a": "Irene Burillo",
-   "b": "Leyre Romero Gormaz",
-   "p_a": 0.36493882768667674,
-   "winner": "Leyre Romero Gormaz",
+   "date": "2026-11-19T06:00:00",
+   "tour": "atp",
+   "a": "Frances Tiafoe",
+   "b": "Daniil Medvedev",
+   "p_a": 0.406718230363153,
+   "winner": "Daniil Medvedev",
    "correct": true,
-   "p_winner": 0.6350611723133233
+   "p_winner": 0.593281769636847
+  },
+  {
+   "date": "2026-11-19T06:00:00",
+   "tour": "atp",
+   "a": "Rafael Jodar",
+   "b": "Ben Shelton",
+   "p_a": 0.3334953321270987,
+   "winner": "Ben Shelton",
+   "correct": true,
+   "p_winner": 0.6665046678729013
   },
   {
    "date": "2026-11-19T06:00:00",
@@ -509,12 +478,12 @@
   {
    "date": "2026-11-19T06:00:00",
    "tour": "atp",
-   "a": "Rafael Jodar",
-   "b": "Ben Shelton",
-   "p_a": 0.3334953321270987,
-   "winner": "Ben Shelton",
+   "a": "Arthur Fils",
+   "b": "Alexander Zverev",
+   "p_a": 0.3892240290810207,
+   "winner": "Alexander Zverev",
    "correct": true,
-   "p_winner": 0.6665046678729013
+   "p_winner": 0.6107759709189793
   },
   {
    "date": "2026-11-19T06:00:00",
@@ -525,26 +494,6 @@
    "winner": "Carlos Alcaraz",
    "correct": true,
    "p_winner": 0.9170598506818441
-  },
-  {
-   "date": "2026-11-19T06:00:00",
-   "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Daniil Medvedev",
-   "p_a": 0.406718230363153,
-   "winner": "Daniil Medvedev",
-   "correct": true,
-   "p_winner": 0.593281769636847
-  },
-  {
-   "date": "2026-11-19T06:00:00",
-   "tour": "atp",
-   "a": "Arthur Fils",
-   "b": "Alexander Zverev",
-   "p_a": 0.3892240290810207,
-   "winner": "Alexander Zverev",
-   "correct": true,
-   "p_winner": 0.6107759709189793
   },
   {
    "date": "2026-11-18T23:30:00",
@@ -569,12 +518,12 @@
   {
    "date": "2026-11-18T06:00:00",
    "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Flavio Cobolli",
-   "p_a": 0.6382331078236103,
-   "winner": "Frances Tiafoe",
+   "a": "Flavio Cobolli",
+   "b": "Carlos Alcaraz",
+   "p_a": 0.08900823989716139,
+   "winner": "Carlos Alcaraz",
    "correct": true,
-   "p_winner": 0.6382331078236103
+   "p_winner": 0.9109917601028386
   },
   {
    "date": "2026-11-18T06:00:00",
@@ -589,12 +538,12 @@
   {
    "date": "2026-11-18T06:00:00",
    "tour": "atp",
-   "a": "Flavio Cobolli",
-   "b": "Carlos Alcaraz",
-   "p_a": 0.08900823989716139,
-   "winner": "Carlos Alcaraz",
+   "a": "Frances Tiafoe",
+   "b": "Flavio Cobolli",
+   "p_a": 0.6382331078236103,
+   "winner": "Frances Tiafoe",
    "correct": true,
-   "p_winner": 0.9109917601028386
+   "p_winner": 0.6382331078236103
   },
   {
    "date": "2026-11-18T06:00:00",
@@ -619,12 +568,12 @@
   {
    "date": "2026-11-18T06:00:00",
    "tour": "wta",
-   "a": "Sofia Costoulas",
-   "b": "Guiomar Maristany Zuleta De Reales",
-   "p_a": 0.27031404671679676,
-   "winner": "Guiomar Maristany Zuleta De Reales",
+   "a": "Nadia Podoroska",
+   "b": "Leyre Romero Gormaz",
+   "p_a": 0.4641737369841862,
+   "winner": "Leyre Romero Gormaz",
    "correct": true,
-   "p_winner": 0.7296859532832032
+   "p_winner": 0.5358262630158138
   },
   {
    "date": "2026-11-18T06:00:00",
@@ -639,12 +588,12 @@
   {
    "date": "2026-11-18T06:00:00",
    "tour": "wta",
-   "a": "Nadia Podoroska",
-   "b": "Leyre Romero Gormaz",
-   "p_a": 0.4641737369841862,
-   "winner": "Leyre Romero Gormaz",
+   "a": "Sofia Costoulas",
+   "b": "Guiomar Maristany Zuleta De Reales",
+   "p_a": 0.27031404671679676,
+   "winner": "Guiomar Maristany Zuleta De Reales",
    "correct": true,
-   "p_winner": 0.5358262630158138
+   "p_winner": 0.7296859532832032
   },
   {
    "date": "2026-11-18T06:00:00",
@@ -659,12 +608,62 @@
   {
    "date": "2026-11-17T06:00:00",
    "tour": "atp",
+   "a": "Rafael Jodar",
+   "b": "Arthur Fils",
+   "p_a": 0.4368583779735055,
+   "winner": "Arthur Fils",
+   "correct": true,
+   "p_winner": 0.5631416220264944
+  },
+  {
+   "date": "2026-11-17T06:00:00",
+   "tour": "atp",
+   "a": "Ben Shelton",
+   "b": "Alexander Zverev",
+   "p_a": 0.4926662179657197,
+   "winner": "Alexander Zverev",
+   "correct": true,
+   "p_winner": 0.5073337820342803
+  },
+  {
+   "date": "2026-11-17T06:00:00",
+   "tour": "atp",
+   "a": "Rafael Jodar",
+   "b": "Ben Shelton",
+   "p_a": 0.3574400643586686,
+   "winner": "Ben Shelton",
+   "correct": true,
+   "p_winner": 0.6425599356413314
+  },
+  {
+   "date": "2026-11-17T06:00:00",
+   "tour": "atp",
    "a": "Flavio Cobolli",
    "b": "Carlos Alcaraz",
    "p_a": 0.0919267965744403,
    "winner": "Carlos Alcaraz",
    "correct": true,
    "p_winner": 0.9080732034255596
+  },
+  {
+   "date": "2026-11-17T06:00:00",
+   "tour": "atp",
+   "a": "Daniil Medvedev",
+   "b": "Carlos Alcaraz",
+   "p_a": 0.18385186900864683,
+   "winner": "Carlos Alcaraz",
+   "correct": true,
+   "p_winner": 0.8161481309913532
+  },
+  {
+   "date": "2026-11-17T06:00:00",
+   "tour": "atp",
+   "a": "Frances Tiafoe",
+   "b": "Daniil Medvedev",
+   "p_a": 0.43212915415248665,
+   "winner": "Daniil Medvedev",
+   "correct": true,
+   "p_winner": 0.5678708458475134
   },
   {
    "date": "2026-11-17T06:00:00",
@@ -680,56 +679,6 @@
    "date": "2026-11-17T06:00:00",
    "tour": "atp",
    "a": "Frances Tiafoe",
-   "b": "Daniil Medvedev",
-   "p_a": 0.43212915415248665,
-   "winner": "Daniil Medvedev",
-   "correct": true,
-   "p_winner": 0.5678708458475134
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Daniil Medvedev",
-   "b": "Carlos Alcaraz",
-   "p_a": 0.18385186900864683,
-   "winner": "Carlos Alcaraz",
-   "correct": true,
-   "p_winner": 0.8161481309913532
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Rafael Jodar",
-   "b": "Arthur Fils",
-   "p_a": 0.4368583779735055,
-   "winner": "Arthur Fils",
-   "correct": true,
-   "p_winner": 0.5631416220264944
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Rafael Jodar",
-   "b": "Ben Shelton",
-   "p_a": 0.3574400643586686,
-   "winner": "Ben Shelton",
-   "correct": true,
-   "p_winner": 0.6425599356413314
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Ben Shelton",
-   "b": "Alexander Zverev",
-   "p_a": 0.4926662179657197,
-   "winner": "Alexander Zverev",
-   "correct": true,
-   "p_winner": 0.5073337820342803
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Frances Tiafoe",
    "b": "Flavio Cobolli",
    "p_a": 0.628712511056935,
    "winner": "Frances Tiafoe",
@@ -739,12 +688,12 @@
   {
    "date": "2026-11-17T06:00:00",
    "tour": "wta",
-   "a": "Darja Semenistaja",
-   "b": "Irene Burillo",
-   "p_a": 0.3766805947148754,
-   "winner": "Irene Burillo",
+   "a": "Varvara Lepchenko",
+   "b": "Nadia Podoroska",
+   "p_a": 0.2396271104014122,
+   "winner": "Nadia Podoroska",
    "correct": true,
-   "p_winner": 0.6233194052851245
+   "p_winner": 0.7603728895985877
   },
   {
    "date": "2026-11-17T06:00:00",
@@ -789,12 +738,12 @@
   {
    "date": "2026-11-17T06:00:00",
    "tour": "wta",
-   "a": "Varvara Lepchenko",
-   "b": "Nadia Podoroska",
-   "p_a": 0.2396271104014122,
-   "winner": "Nadia Podoroska",
+   "a": "Darja Semenistaja",
+   "b": "Irene Burillo",
+   "p_a": 0.3766805947148754,
+   "winner": "Irene Burillo",
    "correct": true,
-   "p_winner": 0.7603728895985877
+   "p_winner": 0.6233194052851245
   },
   {
    "date": "2026-11-17T06:00:00",
@@ -1105,16 +1054,6 @@
    "winner": "Thiago Agustin Tirante",
    "correct": false,
    "p_winner": 0.4774809523522302
-  },
-  {
-   "date": "2026-11-13T06:00:00",
-   "tour": "wta",
-   "a": "Elizabeth Mandlik",
-   "b": "Laura Samson",
-   "p_a": 0.3178798626037584,
-   "winner": "Elizabeth Mandlik",
-   "correct": false,
-   "p_winner": 0.3178798626037584
   }
  ]
 }
