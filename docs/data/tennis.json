@@ -1,233 +1,83 @@
 {
  "summary": {
-  "generated_at": "2026-12-02T03:02:44.123655",
+  "generated_at": "2026-12-03T02:39:34.029640",
   "version": "tennis-elo-v1",
-  "history_matches": 23648,
+  "history_matches": 23657,
   "backtest": {
-   "matches": 14580,
+   "matches": 14588,
    "weight": 0.0,
-   "accuracy": 0.6193415637860082,
-   "log_loss": 0.6486877559179474,
+   "accuracy": 0.6192761173567316,
+   "log_loss": 0.6486736090033475,
    "naive_log_loss": 0.6931471805599452,
    "calibration": [
     {
-     "predicted": 0.5489808259401432,
-     "observed": 0.535834365599009,
-     "n": 5651
+     "predicted": 0.5489890498266086,
+     "observed": 0.5355500530597807,
+     "n": 5654
     },
     {
-     "predicted": 0.646580257301605,
-     "observed": 0.6167507125630344,
-     "n": 4561
+     "predicted": 0.6465788574510007,
+     "observed": 0.616783523225241,
+     "n": 4564
     },
     {
-     "predicted": 0.7451099347179732,
-     "observed": 0.6851048445408532,
-     "n": 2766
+     "predicted": 0.7451255242182286,
+     "observed": 0.6852186483556199,
+     "n": 2767
     },
     {
-     "predicted": 0.840908169234708,
-     "observed": 0.7805840568271507,
-     "n": 1267
+     "predicted": 0.8409168543936321,
+     "observed": 0.7807570977917981,
+     "n": 1268
     },
     {
-     "predicted": 0.9300897813865847,
+     "predicted": 0.9300897813865845,
      "observed": 0.9104477611940298,
      "n": 335
     }
    ]
   },
   "live": {
-   "settled": 966,
-   "pending": 16,
-   "accuracy": 0.644927536231884,
-   "log_loss": 0.6276310944687723
+   "settled": 979,
+   "pending": 10,
+   "accuracy": 0.6435137895812053,
+   "log_loss": 0.6271701994625478
   },
-  "history_to": "2026-12-01T19:55:00",
+  "history_to": "2026-12-02T19:35:00",
   "odds": {
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "available": true,
-   "reason": "",
+   "available": false,
+   "reason": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
    "updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "age_hours": 1.6007979719444443,
+   "age_hours": 25.214660745555555,
    "snapshots": 0
   }
  },
  "upcoming": [
   {
    "tour": "wta",
-   "date": "2026-12-02T10:30:00",
+   "date": "2026-12-03T11:00:00",
    "tournament": "Open Angers Loire Trélazé",
    "surface": "Hard",
-   "a": "Mariam Bolkvadze",
+   "a": "Weronika Falkowska",
    "b": "Veronika Podrez",
-   "a_full": "Mariam Bolkvadze",
+   "a_full": "Weronika Falkowska",
    "b_full": "Veronika Podrez",
-   "p_a": 0.5301236493319136,
+   "p_a": 0.46342103006054297,
    "games": [
-    24,
-    26
-   ],
-   "rating": [
-    1646,
-    1568
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T12:00:00",
-   "tournament": "Open Angers Loire Trélazé",
-   "surface": "Hard",
-   "a": "Diana Martynov",
-   "b": "Katarina Zavatska",
-   "a_full": "Diana Martynov",
-   "b_full": "Katarina Zavatska",
-   "p_a": 0.35810067550167907,
-   "games": [
-    18,
-    26
-   ],
-   "rating": [
-    1410,
-    1540
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T14:00:00",
-   "tournament": "Open Angers Loire Trélazé",
-   "surface": "Hard",
-   "a": "Teodora Kostovic",
-   "b": "Jessika Ponchet",
-   "a_full": "Teodora Kostovic",
-   "b_full": "Jessika Ponchet",
-   "p_a": 0.6089704728099928,
-   "games": [
-    68,
-    34
-   ],
-   "rating": [
-    1590,
-    1526
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T15:30:00",
-   "tournament": "Open Angers Loire Trélazé",
-   "surface": "Hard",
-   "a": "Greet Minnen",
-   "b": "Sonay Kartal",
-   "a_full": "Greet Minnen",
-   "b_full": "Sonay Kartal",
-   "p_a": 0.1480790492498537,
-   "games": [
-    49,
-    53
-   ],
-   "rating": [
-    1608,
-    1898
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T16:30:00",
-   "tournament": "Quito Open",
-   "surface": "Hard",
-   "a": "Polona Hercog",
-   "b": "Ipek Oz",
-   "a_full": "Polona Hercog",
-   "b_full": "Ipek Oz",
-   "p_a": 0.6824820564382377,
-   "games": [
-    45,
-    18
-   ],
-   "rating": [
-    1619,
-    1498
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T16:30:00",
-   "tournament": "Quito Open",
-   "surface": "Hard",
-   "a": "Anastasia Zolotareva",
-   "b": "Zhibek Kulambayeva",
-   "a_full": "Anastasia Zolotareva",
-   "b_full": "Zhibek Kulambayeva",
-   "p_a": 0.424119784845314,
-   "games": [
-    28,
+    27,
     27
    ],
    "rating": [
-    1447,
-    1499
+    1613,
+    1607
    ],
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
    "market_p_a": null,
    "market_p_b": null,
    "market_overround": null,
@@ -236,164 +86,14 @@
   },
   {
    "tour": "wta",
-   "date": "2026-12-02T18:00:00",
-   "tournament": "Quito Open",
-   "surface": "Hard",
-   "a": "Carolina Alves",
-   "b": "Julia Riera",
-   "a_full": "Carolina Alves",
-   "b_full": "Julia Riera",
-   "p_a": 0.2117539180750257,
-   "games": [
-    27,
-    64
-   ],
-   "rating": [
-    1410,
-    1641
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T18:00:00",
-   "tournament": "Quito Open",
-   "surface": "Hard",
-   "a": "Laura Pigossi",
-   "b": "Tatjana Maria",
-   "a_full": "Laura Pigossi",
-   "b_full": "Tatjana Maria",
-   "p_a": 0.1323939550960272,
-   "games": [
-    51,
-    100
-   ],
-   "rating": [
-    1386,
-    1748
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T19:00:00",
-   "tournament": "Open Angers Loire Trélazé",
-   "surface": "Hard",
-   "a": "Zhang Shuai",
-   "b": "Sarah Iliev",
-   "a_full": "Zhang Shuai",
-   "b_full": "Sarah Iliev",
-   "p_a": 0.7206208487030111,
-   "games": [
-    79,
-    4
-   ],
-   "rating": [
-    1603,
-    1403
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-02T20:30:00",
-   "tournament": "Open Angers Loire Trélazé",
-   "surface": "Hard",
-   "a": "Lisa Pigato",
-   "b": "Elena Pridankina",
-   "a_full": "Lisa Pigato",
-   "b_full": "Elena Pridankina",
-   "p_a": 0.5874364674085616,
-   "games": [
-    34,
-    67
-   ],
-   "rating": [
-    1640,
-    1584
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-03T06:00:00",
-   "tournament": "Open Angers Loire Trélazé",
-   "surface": "Hard",
-   "a": "Aliona Falei",
-   "b": "Elsa Jacquemot",
-   "a_full": "Aliona Falei",
-   "b_full": "Elsa Jacquemot",
-   "p_a": 0.5528907805318916,
-   "games": [
-    28,
-    98
-   ],
-   "rating": [
-    1603,
-    1571
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
-  {
-   "tour": "wta",
-   "date": "2026-12-03T06:00:00",
+   "date": "2026-12-03T13:00:00",
    "tournament": "Open Angers Loire Trélazé",
    "surface": "Hard",
    "a": "Mina Hodzic",
    "b": "Oceane Dodin",
    "a_full": "Mina Hodzic",
    "b_full": "Oceane Dodin",
-   "p_a": 0.42240057120857283,
+   "p_a": 0.42240057120857266,
    "games": [
     25,
     23
@@ -406,8 +106,8 @@
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
    "market_p_a": null,
    "market_p_b": null,
    "market_overround": null,
@@ -416,7 +116,7 @@
   },
   {
    "tour": "wta",
-   "date": "2026-12-03T06:00:00",
+   "date": "2026-12-03T16:00:00",
    "tournament": "Quito Open",
    "surface": "Hard",
    "a": "Miriana Tona",
@@ -436,8 +136,8 @@
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
    "market_p_a": null,
    "market_p_b": null,
    "market_overround": null,
@@ -446,7 +146,7 @@
   },
   {
    "tour": "wta",
-   "date": "2026-12-03T06:00:00",
+   "date": "2026-12-03T16:00:00",
    "tournament": "Quito Open",
    "surface": "Hard",
    "a": "Diletta Cherubini",
@@ -466,8 +166,8 @@
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
    "market_p_a": null,
    "market_p_b": null,
    "market_overround": null,
@@ -476,7 +176,7 @@
   },
   {
    "tour": "wta",
-   "date": "2026-12-03T06:00:00",
+   "date": "2026-12-03T16:00:00",
    "tournament": "Quito Open",
    "surface": "Hard",
    "a": "Mell Reasco Gonzalez",
@@ -496,8 +196,8 @@
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
    "market_p_a": null,
    "market_p_b": null,
    "market_overround": null,
@@ -506,14 +206,14 @@
   },
   {
    "tour": "wta",
-   "date": "2026-12-03T06:00:00",
+   "date": "2026-12-03T16:00:00",
    "tournament": "Quito Open",
    "surface": "Hard",
    "a": "Darja Semenistaja",
    "b": "Fernanda Labrana",
    "a_full": "Darja Semenistaja",
    "b_full": "Fernanda Labrana",
-   "p_a": 0.5127975493573848,
+   "p_a": 0.512797549357385,
    "games": [
     91,
     11
@@ -526,8 +226,128 @@
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
-   "odds_age_hours": 1.6007979719444443,
-   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-03T17:30:00",
+   "tournament": "Quito Open",
+   "surface": "Hard",
+   "a": "Laura Pigossi",
+   "b": "Tatjana Maria",
+   "a_full": "Laura Pigossi",
+   "b_full": "Tatjana Maria",
+   "p_a": 0.1323939550960272,
+   "games": [
+    51,
+    100
+   ],
+   "rating": [
+    1386,
+    1748
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-03T19:00:00",
+   "tournament": "Open Angers Loire Trélazé",
+   "surface": "Hard",
+   "a": "Clara Burel",
+   "b": "Katarina Zavatska",
+   "a_full": "Clara Burel",
+   "b_full": "Katarina Zavatska",
+   "p_a": 0.8477081987963595,
+   "games": [
+    25,
+    27
+   ],
+   "rating": [
+    1837,
+    1560
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-03T20:30:00",
+   "tournament": "Open Angers Loire Trélazé",
+   "surface": "Hard",
+   "a": "Aliona Falei",
+   "b": "Elsa Jacquemot",
+   "a_full": "Aliona Falei",
+   "b_full": "Elsa Jacquemot",
+   "p_a": 0.5528907805318916,
+   "games": [
+    28,
+    98
+   ],
+   "rating": [
+    1603,
+    1571
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-04T06:00:00",
+   "tournament": "Quito Open",
+   "surface": "Hard",
+   "a": "Ipek Oz",
+   "b": "Julia Riera",
+   "a_full": "Ipek Oz",
+   "b_full": "Julia Riera",
+   "p_a": 0.35206659054801154,
+   "games": [
+    19,
+    65
+   ],
+   "rating": [
+    1545,
+    1651
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-02T01:26:41.250956+00:00",
+   "odds_age_hours": 25.214660745555555,
+   "odds_status": "Zdroj kurzů je zastaralý (25.2 h; limit 12 h).",
    "market_p_a": null,
    "market_p_b": null,
    "market_overround": null,
@@ -536,6 +356,96 @@
   }
  ],
  "settled": [
+  {
+   "date": "2026-12-02T18:00:00",
+   "tour": "wta",
+   "a": "Carolina Alves",
+   "b": "Julia Riera",
+   "p_a": 0.2117539180750257,
+   "winner": "Julia Riera",
+   "correct": true,
+   "p_winner": 0.7882460819249744
+  },
+  {
+   "date": "2026-12-02T16:30:00",
+   "tour": "wta",
+   "a": "Anastasia Zolotareva",
+   "b": "Zhibek Kulambayeva",
+   "p_a": 0.424119784845314,
+   "winner": "Anastasia Zolotareva",
+   "correct": false,
+   "p_winner": 0.424119784845314
+  },
+  {
+   "date": "2026-12-02T16:30:00",
+   "tour": "wta",
+   "a": "Polona Hercog",
+   "b": "Ipek Oz",
+   "p_a": 0.6824820564382377,
+   "winner": "Ipek Oz",
+   "correct": false,
+   "p_winner": 0.31751794356176233
+  },
+  {
+   "date": "2026-12-02T15:30:00",
+   "tour": "wta",
+   "a": "Greet Minnen",
+   "b": "Sonay Kartal",
+   "p_a": 0.1480790492498537,
+   "winner": "Sonay Kartal",
+   "correct": true,
+   "p_winner": 0.8519209507501463
+  },
+  {
+   "date": "2026-12-02T06:00:00",
+   "tour": "wta",
+   "a": "Zhang Shuai",
+   "b": "Sarah Iliev",
+   "p_a": 0.7206208487030111,
+   "winner": "Zhang Shuai",
+   "correct": true,
+   "p_winner": 0.7206208487030111
+  },
+  {
+   "date": "2026-12-02T06:00:00",
+   "tour": "wta",
+   "a": "Mariam Bolkvadze",
+   "b": "Veronika Podrez",
+   "p_a": 0.5301236493319136,
+   "winner": "Veronika Podrez",
+   "correct": false,
+   "p_winner": 0.4698763506680864
+  },
+  {
+   "date": "2026-12-02T06:00:00",
+   "tour": "wta",
+   "a": "Lisa Pigato",
+   "b": "Elena Pridankina",
+   "p_a": 0.5874364674085616,
+   "winner": "Elena Pridankina",
+   "correct": false,
+   "p_winner": 0.4125635325914384
+  },
+  {
+   "date": "2026-12-02T06:00:00",
+   "tour": "wta",
+   "a": "Teodora Kostovic",
+   "b": "Jessika Ponchet",
+   "p_a": 0.6089704728099928,
+   "winner": "Teodora Kostovic",
+   "correct": true,
+   "p_winner": 0.6089704728099928
+  },
+  {
+   "date": "2026-12-02T06:00:00",
+   "tour": "wta",
+   "a": "Diana Martynov",
+   "b": "Katarina Zavatska",
+   "p_a": 0.35810067550167907,
+   "winner": "Katarina Zavatska",
+   "correct": true,
+   "p_winner": 0.6418993244983209
+  },
   {
    "date": "2026-12-01T20:30:00",
    "tour": "wta",
@@ -579,16 +489,6 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Bianca Jolie Fernandez",
-   "b": "Ipek Oz",
-   "p_a": 0.4949721459327977,
-   "winner": "Ipek Oz",
-   "correct": true,
-   "p_winner": 0.5050278540672023
-  },
-  {
-   "date": "2026-12-01T06:00:00",
-   "tour": "wta",
    "a": "Weronika Falkowska",
    "b": "Rositsa Dencheva",
    "p_a": 0.26112448434622626,
@@ -599,12 +499,12 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Greet Minnen",
-   "b": "Lidia Encheva",
-   "p_a": 0.5876090233454033,
-   "winner": "Greet Minnen",
+   "a": "Diana Martynov",
+   "b": "Katarina Zavatska",
+   "p_a": 0.35810067550167907,
+   "winner": "Katarina Zavatska",
    "correct": true,
-   "p_winner": 0.5876090233454033
+   "p_winner": 0.6418993244983209
   },
   {
    "date": "2026-12-01T06:00:00",
@@ -619,32 +519,12 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Oceane Dodin",
-   "b": "Alice Tubello",
-   "p_a": 0.15874666489085712,
-   "winner": "Oceane Dodin",
-   "correct": false,
-   "p_winner": 0.15874666489085712
-  },
-  {
-   "date": "2026-12-01T06:00:00",
-   "tour": "wta",
-   "a": "Sol Ailin Larraya Guidi",
-   "b": "Tatjana Maria",
-   "p_a": 0.14782275716523097,
-   "winner": "Tatjana Maria",
+   "a": "Greet Minnen",
+   "b": "Lidia Encheva",
+   "p_a": 0.5876090233454033,
+   "winner": "Greet Minnen",
    "correct": true,
-   "p_winner": 0.852177242834769
-  },
-  {
-   "date": "2026-12-01T06:00:00",
-   "tour": "wta",
-   "a": "Justina Gonzalez Daniele",
-   "b": "Julia Riera",
-   "p_a": 0.2539886302721032,
-   "winner": "Julia Riera",
-   "correct": true,
-   "p_winner": 0.7460113697278967
+   "p_winner": 0.5876090233454033
   },
   {
    "date": "2026-12-01T06:00:00",
@@ -659,12 +539,32 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Valeriya Strakhova",
-   "b": "Vivian Wolff",
-   "p_a": 0.7292511665404882,
-   "winner": "Valeriya Strakhova",
+   "a": "Mariam Bolkvadze",
+   "b": "Veronika Podrez",
+   "p_a": 0.5301236493319136,
+   "winner": "Veronika Podrez",
+   "correct": false,
+   "p_winner": 0.4698763506680864
+  },
+  {
+   "date": "2026-12-01T06:00:00",
+   "tour": "wta",
+   "a": "Liv Boulard",
+   "b": "Elsa Jacquemot",
+   "p_a": 0.44336441131906407,
+   "winner": "Elsa Jacquemot",
    "correct": true,
-   "p_winner": 0.7292511665404882
+   "p_winner": 0.556635588680936
+  },
+  {
+   "date": "2026-12-01T06:00:00",
+   "tour": "wta",
+   "a": "Oceane Dodin",
+   "b": "Alice Tubello",
+   "p_a": 0.15874666489085712,
+   "winner": "Oceane Dodin",
+   "correct": false,
+   "p_winner": 0.15874666489085712
   },
   {
    "date": "2026-12-01T06:00:00",
@@ -679,12 +579,12 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Diletta Cherubini",
-   "b": "Ayana Akli",
-   "p_a": 0.5235148750788857,
-   "winner": "Diletta Cherubini",
+   "a": "Justina Gonzalez Daniele",
+   "b": "Julia Riera",
+   "p_a": 0.2539886302721032,
+   "winner": "Julia Riera",
    "correct": true,
-   "p_winner": 0.5235148750788857
+   "p_winner": 0.7460113697278967
   },
   {
    "date": "2026-12-01T06:00:00",
@@ -699,12 +599,42 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Liv Boulard",
-   "b": "Elsa Jacquemot",
-   "p_a": 0.44336441131906407,
-   "winner": "Elsa Jacquemot",
+   "a": "Diletta Cherubini",
+   "b": "Ayana Akli",
+   "p_a": 0.5235148750788857,
+   "winner": "Diletta Cherubini",
    "correct": true,
-   "p_winner": 0.556635588680936
+   "p_winner": 0.5235148750788857
+  },
+  {
+   "date": "2026-12-01T06:00:00",
+   "tour": "wta",
+   "a": "Valeriya Strakhova",
+   "b": "Vivian Wolff",
+   "p_a": 0.7292511665404882,
+   "winner": "Valeriya Strakhova",
+   "correct": true,
+   "p_winner": 0.7292511665404882
+  },
+  {
+   "date": "2026-12-01T06:00:00",
+   "tour": "wta",
+   "a": "Sol Ailin Larraya Guidi",
+   "b": "Tatjana Maria",
+   "p_a": 0.14782275716523097,
+   "winner": "Tatjana Maria",
+   "correct": true,
+   "p_winner": 0.852177242834769
+  },
+  {
+   "date": "2026-12-01T06:00:00",
+   "tour": "wta",
+   "a": "Bianca Jolie Fernandez",
+   "b": "Ipek Oz",
+   "p_a": 0.4949721459327977,
+   "winner": "Ipek Oz",
+   "correct": true,
+   "p_winner": 0.5050278540672023
   },
   {
    "date": "2026-11-30T19:00:00",
@@ -729,22 +659,22 @@
   {
    "date": "2026-11-30T17:30:00",
    "tour": "wta",
-   "a": "Martina Colmegna",
-   "b": "Zhibek Kulambayeva",
-   "p_a": 0.5579217436154796,
-   "winner": "Zhibek Kulambayeva",
-   "correct": false,
-   "p_winner": 0.44207825638452036
-  },
-  {
-   "date": "2026-11-30T17:30:00",
-   "tour": "wta",
    "a": "Polona Hercog",
    "b": "Lea Ma",
    "p_a": 0.6418998750420034,
    "winner": "Polona Hercog",
    "correct": true,
    "p_winner": 0.6418998750420034
+  },
+  {
+   "date": "2026-11-30T17:30:00",
+   "tour": "wta",
+   "a": "Martina Colmegna",
+   "b": "Zhibek Kulambayeva",
+   "p_a": 0.5579217436154796,
+   "winner": "Zhibek Kulambayeva",
+   "correct": false,
+   "p_winner": 0.44207825638452036
   },
   {
    "date": "2026-11-30T16:00:00",
@@ -759,12 +689,12 @@
   {
    "date": "2026-11-30T06:00:00",
    "tour": "wta",
-   "a": "Weronika Falkowska",
-   "b": "Rositsa Dencheva",
-   "p_a": 0.26112448434622626,
-   "winner": "Weronika Falkowska",
+   "a": "Mariam Bolkvadze",
+   "b": "Veronika Podrez",
+   "p_a": 0.5301236493319136,
+   "winner": "Veronika Podrez",
    "correct": false,
-   "p_winner": 0.26112448434622626
+   "p_winner": 0.4698763506680864
   },
   {
    "date": "2026-11-30T06:00:00",
@@ -799,6 +729,16 @@
   {
    "date": "2026-11-30T06:00:00",
    "tour": "wta",
+   "a": "Diana Martynov",
+   "b": "Katarina Zavatska",
+   "p_a": 0.35810067550167907,
+   "winner": "Katarina Zavatska",
+   "correct": true,
+   "p_winner": 0.6418993244983209
+  },
+  {
+   "date": "2026-11-30T06:00:00",
+   "tour": "wta",
    "a": "Jenny Lim",
    "b": "Sarah Iliev",
    "p_a": 0.6443272567260053,
@@ -829,22 +769,22 @@
   {
    "date": "2026-11-30T06:00:00",
    "tour": "wta",
-   "a": "Liv Boulard",
-   "b": "Elsa Jacquemot",
-   "p_a": 0.44336441131906407,
-   "winner": "Elsa Jacquemot",
-   "correct": true,
-   "p_winner": 0.556635588680936
+   "a": "Weronika Falkowska",
+   "b": "Rositsa Dencheva",
+   "p_a": 0.26112448434622626,
+   "winner": "Weronika Falkowska",
+   "correct": false,
+   "p_winner": 0.26112448434622626
   },
   {
    "date": "2026-11-30T06:00:00",
    "tour": "wta",
-   "a": "Jessika Ponchet",
-   "b": "Darya Khamutsianskaya",
-   "p_a": 0.32652755905586134,
-   "winner": "Jessika Ponchet",
-   "correct": false,
-   "p_winner": 0.32652755905586134
+   "a": "Teodora Kostovic",
+   "b": "Manon Leonard",
+   "p_a": 0.8251435748197781,
+   "winner": "Teodora Kostovic",
+   "correct": true,
+   "p_winner": 0.8251435748197781
   },
   {
    "date": "2026-11-30T06:00:00",
@@ -859,12 +799,12 @@
   {
    "date": "2026-11-30T06:00:00",
    "tour": "wta",
-   "a": "Teodora Kostovic",
-   "b": "Manon Leonard",
-   "p_a": 0.8251435748197781,
-   "winner": "Teodora Kostovic",
+   "a": "Liv Boulard",
+   "b": "Elsa Jacquemot",
+   "p_a": 0.44336441131906407,
+   "winner": "Elsa Jacquemot",
    "correct": true,
-   "p_winner": 0.8251435748197781
+   "p_winner": 0.556635588680936
   },
   {
    "date": "2026-11-30T06:00:00",
@@ -885,6 +825,16 @@
    "winner": "Elena Pridankina",
    "correct": true,
    "p_winner": 0.6938957958228567
+  },
+  {
+   "date": "2026-11-30T06:00:00",
+   "tour": "wta",
+   "a": "Jessika Ponchet",
+   "b": "Darya Khamutsianskaya",
+   "p_a": 0.32652755905586134,
+   "winner": "Jessika Ponchet",
+   "correct": false,
+   "p_winner": 0.32652755905586134
   },
   {
    "date": "2026-11-29T17:00:00",
@@ -1049,16 +999,6 @@
   {
    "date": "2026-11-24T06:00:00",
    "tour": "wta",
-   "a": "Irene Burillo",
-   "b": "Lourdes Ayala",
-   "p_a": 0.5657810792174547,
-   "winner": "Irene Burillo",
-   "correct": true,
-   "p_winner": 0.5657810792174547
-  },
-  {
-   "date": "2026-11-24T06:00:00",
-   "tour": "wta",
    "a": "Laura Samson",
    "b": "Victoria Bosio",
    "p_a": 0.7855069036903942,
@@ -1075,6 +1015,16 @@
    "winner": "Veronika Erjavec",
    "correct": true,
    "p_winner": 0.5463844084695736
+  },
+  {
+   "date": "2026-11-24T06:00:00",
+   "tour": "wta",
+   "a": "Irene Burillo",
+   "b": "Lourdes Ayala",
+   "p_a": 0.5657810792174547,
+   "winner": "Irene Burillo",
+   "correct": true,
+   "p_winner": 0.5657810792174547
   },
   {
    "date": "2026-11-23T20:00:00",
@@ -1279,22 +1229,22 @@
   {
    "date": "2026-11-19T06:00:00",
    "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Daniil Medvedev",
-   "p_a": 0.406718230363153,
-   "winner": "Daniil Medvedev",
-   "correct": true,
-   "p_winner": 0.593281769636847
-  },
-  {
-   "date": "2026-11-19T06:00:00",
-   "tour": "atp",
    "a": "Arthur Fils",
    "b": "Alexander Zverev",
    "p_a": 0.3892240290810207,
    "winner": "Alexander Zverev",
    "correct": true,
    "p_winner": 0.6107759709189793
+  },
+  {
+   "date": "2026-11-19T06:00:00",
+   "tour": "atp",
+   "a": "Frances Tiafoe",
+   "b": "Daniil Medvedev",
+   "p_a": 0.406718230363153,
+   "winner": "Daniil Medvedev",
+   "correct": true,
+   "p_winner": 0.593281769636847
   },
   {
    "date": "2026-11-19T06:00:00",
@@ -1405,136 +1355,6 @@
    "winner": "Ben Shelton",
    "correct": true,
    "p_winner": 0.6659347600097809
-  },
-  {
-   "date": "2026-11-18T06:00:00",
-   "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Flavio Cobolli",
-   "p_a": 0.6382331078236103,
-   "winner": "Frances Tiafoe",
-   "correct": true,
-   "p_winner": 0.6382331078236103
-  },
-  {
-   "date": "2026-11-18T06:00:00",
-   "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Daniil Medvedev",
-   "p_a": 0.42325827511278175,
-   "winner": "Daniil Medvedev",
-   "correct": true,
-   "p_winner": 0.5767417248872182
-  },
-  {
-   "date": "2026-11-18T06:00:00",
-   "tour": "wta",
-   "a": "Sofia Costoulas",
-   "b": "Guiomar Maristany Zuleta De Reales",
-   "p_a": 0.27031404671679676,
-   "winner": "Guiomar Maristany Zuleta De Reales",
-   "correct": true,
-   "p_winner": 0.7296859532832032
-  },
-  {
-   "date": "2026-11-18T06:00:00",
-   "tour": "wta",
-   "a": "Nadia Podoroska",
-   "b": "Leyre Romero Gormaz",
-   "p_a": 0.4641737369841862,
-   "winner": "Leyre Romero Gormaz",
-   "correct": true,
-   "p_winner": 0.5358262630158138
-  },
-  {
-   "date": "2026-11-18T06:00:00",
-   "tour": "wta",
-   "a": "Irene Burillo",
-   "b": "Anastasia Zolotareva",
-   "p_a": 0.6459549862166456,
-   "winner": "Irene Burillo",
-   "correct": true,
-   "p_winner": 0.6459549862166456
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Flavio Cobolli",
-   "b": "Carlos Alcaraz",
-   "p_a": 0.0919267965744403,
-   "winner": "Carlos Alcaraz",
-   "correct": true,
-   "p_winner": 0.9080732034255596
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Arthur Fils",
-   "b": "Alexander Zverev",
-   "p_a": 0.41599891642129033,
-   "winner": "Alexander Zverev",
-   "correct": true,
-   "p_winner": 0.5840010835787097
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Daniil Medvedev",
-   "p_a": 0.43212915415248665,
-   "winner": "Daniil Medvedev",
-   "correct": true,
-   "p_winner": 0.5678708458475134
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Daniil Medvedev",
-   "b": "Carlos Alcaraz",
-   "p_a": 0.18385186900864683,
-   "winner": "Carlos Alcaraz",
-   "correct": true,
-   "p_winner": 0.8161481309913532
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Rafael Jodar",
-   "b": "Arthur Fils",
-   "p_a": 0.4368583779735055,
-   "winner": "Arthur Fils",
-   "correct": true,
-   "p_winner": 0.5631416220264944
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Rafael Jodar",
-   "b": "Ben Shelton",
-   "p_a": 0.3574400643586686,
-   "winner": "Ben Shelton",
-   "correct": true,
-   "p_winner": 0.6425599356413314
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Frances Tiafoe",
-   "b": "Flavio Cobolli",
-   "p_a": 0.628712511056935,
-   "winner": "Frances Tiafoe",
-   "correct": true,
-   "p_winner": 0.628712511056935
-  },
-  {
-   "date": "2026-11-17T06:00:00",
-   "tour": "atp",
-   "a": "Ben Shelton",
-   "b": "Alexander Zverev",
-   "p_a": 0.4926662179657197,
-   "winner": "Alexander Zverev",
-   "correct": true,
-   "p_winner": 0.5073337820342803
   }
  ]
 }
