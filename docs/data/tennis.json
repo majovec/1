@@ -1,19 +1,19 @@
 {
  "summary": {
-  "generated_at": "2026-12-04T22:37:04.460871",
+  "generated_at": "2026-12-05T08:01:47.272620",
   "version": "tennis-elo-v1",
-  "history_matches": 23673,
+  "history_matches": 23674,
   "backtest": {
-   "matches": 14600,
+   "matches": 14601,
    "weight": 0.0,
-   "accuracy": 0.6191780821917808,
-   "log_loss": 0.6487916561085313,
+   "accuracy": 0.6191356756386549,
+   "log_loss": 0.6488036808882879,
    "naive_log_loss": 0.6931471805599452,
    "calibration": [
     {
-     "predicted": 0.5489946365552125,
-     "observed": 0.5354998233839633,
-     "n": 5662
+     "predicted": 0.5489968424897776,
+     "observed": 0.5354052622285008,
+     "n": 5663
     },
     {
      "predicted": 0.6465838790118953,
@@ -31,25 +31,25 @@
      "n": 1270
     },
     {
-     "predicted": 0.9300897813865845,
+     "predicted": 0.9300897813865847,
      "observed": 0.9104477611940298,
      "n": 335
     }
    ]
   },
   "live": {
-   "settled": 996,
-   "pending": 3,
-   "accuracy": 0.6405622489959839,
-   "log_loss": 0.6312103340406703
+   "settled": 997,
+   "pending": 4,
+   "accuracy": 0.6399197592778335,
+   "log_loss": 0.6314040703809842
   },
-  "history_to": "2026-12-04T17:40:00",
+  "history_to": "2026-12-04T20:20:00",
   "odds": {
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": true,
    "reason": "",
-   "updated_at": "2026-12-04T20:24:41.192484+00:00",
-   "age_hours": 2.2064634408333332,
+   "updated_at": "2026-12-05T06:26:37.043661+00:00",
+   "age_hours": 1.5861747108333333,
    "snapshots": 0
   }
  },
@@ -75,8 +75,38 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-04T20:24:41.192484+00:00",
-   "odds_age_hours": 2.2064634408333332,
+   "odds_updated_at": "2026-12-05T06:26:37.043661+00:00",
+   "odds_age_hours": 1.5861747108333333,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-05T16:30:00",
+   "tournament": "Open Angers Loire Trélazé",
+   "surface": "Hard",
+   "a": "Teodora Kostovic",
+   "b": "Clara Burel",
+   "a_full": "Teodora Kostovic",
+   "b_full": "Clara Burel",
+   "p_a": 0.18443936993233953,
+   "games": [
+    70,
+    27
+   ],
+   "rating": [
+    1633,
+    1885
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-05T06:26:37.043661+00:00",
+   "odds_age_hours": 1.5861747108333333,
    "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
    "market_p_a": null,
    "market_p_b": null,
@@ -93,7 +123,7 @@
    "b": "Laura Pigossi",
    "a_full": "Ipek Oz",
    "b_full": "Laura Pigossi",
-   "p_a": 0.6489283910361071,
+   "p_a": 0.6489283910361072,
    "games": [
     20,
     53
@@ -105,8 +135,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-04T20:24:41.192484+00:00",
-   "odds_age_hours": 2.2064634408333332,
+   "odds_updated_at": "2026-12-05T06:26:37.043661+00:00",
+   "odds_age_hours": 1.5861747108333333,
    "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
    "market_p_a": null,
    "market_p_b": null,
@@ -123,7 +153,7 @@
    "b": "Darja Semenistaja",
    "a_full": "Anastasia Zolotareva",
    "b_full": "Darja Semenistaja",
-   "p_a": 0.4666956798335331,
+   "p_a": 0.466695679833533,
    "games": [
     30,
     93
@@ -135,8 +165,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-04T20:24:41.192484+00:00",
-   "odds_age_hours": 2.2064634408333332,
+   "odds_updated_at": "2026-12-05T06:26:37.043661+00:00",
+   "odds_age_hours": 1.5861747108333333,
    "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
    "market_p_a": null,
    "market_p_b": null,
@@ -146,6 +176,16 @@
   }
  ],
  "settled": [
+  {
+   "date": "2026-12-04T20:00:00",
+   "tour": "wta",
+   "a": "Teodora Kostovic",
+   "b": "Weronika Falkowska",
+   "p_a": 0.4385131560025394,
+   "winner": "Teodora Kostovic",
+   "correct": false,
+   "p_winner": 0.4385131560025394
+  },
   {
    "date": "2026-12-04T18:30:00",
    "tour": "wta",
@@ -499,12 +539,12 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Oceane Dodin",
-   "b": "Alice Tubello",
-   "p_a": 0.15874666489085712,
-   "winner": "Oceane Dodin",
-   "correct": false,
-   "p_winner": 0.15874666489085712
+   "a": "Diana Martynov",
+   "b": "Katarina Zavatska",
+   "p_a": 0.35810067550167907,
+   "winner": "Katarina Zavatska",
+   "correct": true,
+   "p_winner": 0.6418993244983209
   },
   {
    "date": "2026-12-01T06:00:00",
@@ -519,12 +559,12 @@
   {
    "date": "2026-12-01T06:00:00",
    "tour": "wta",
-   "a": "Diana Martynov",
-   "b": "Katarina Zavatska",
-   "p_a": 0.35810067550167907,
-   "winner": "Katarina Zavatska",
-   "correct": true,
-   "p_winner": 0.6418993244983209
+   "a": "Oceane Dodin",
+   "b": "Alice Tubello",
+   "p_a": 0.15874666489085712,
+   "winner": "Oceane Dodin",
+   "correct": false,
+   "p_winner": 0.15874666489085712
   },
   {
    "date": "2026-12-01T06:00:00",
@@ -1135,16 +1175,6 @@
    "winner": "Rebeka Masarova",
    "correct": false,
    "p_winner": 0.40262412772069833
-  },
-  {
-   "date": "2026-11-20T06:00:00",
-   "tour": "atp",
-   "a": "Flavio Cobolli",
-   "b": "Carlos Alcaraz",
-   "p_a": 0.0732183747017381,
-   "winner": "Carlos Alcaraz",
-   "correct": true,
-   "p_winner": 0.9267816252982619
   }
  ]
 }
