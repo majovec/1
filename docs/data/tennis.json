@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-06T00:14:44.092361",
+  "generated_at": "2026-12-06T07:48:24.265874",
   "version": "tennis-elo-v1",
   "history_matches": 23678,
   "backtest": {
@@ -48,8 +48,8 @@
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": true,
    "reason": "",
-   "updated_at": "2026-12-05T19:57:50.739439+00:00",
-   "age_hours": 4.281486922777778,
+   "updated_at": "2026-12-06T06:12:44.674487+00:00",
+   "age_hours": 1.5943309408333335,
    "snapshots": 0
   }
  },
@@ -63,7 +63,7 @@
    "b": "Clara Burel",
    "a_full": "Aliona Falei",
    "b_full": "Clara Burel",
-   "p_a": 0.2240036631253298,
+   "p_a": 0.22400366312532985,
    "games": [
     31,
     28
@@ -75,8 +75,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-05T19:57:50.739439+00:00",
-   "odds_age_hours": 4.281486922777778,
+   "odds_updated_at": "2026-12-06T06:12:44.674487+00:00",
+   "odds_age_hours": 1.5943309408333335,
    "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
    "market_p_a": null,
    "market_p_b": null,
@@ -93,7 +93,7 @@
    "b": "Ipek Oz",
    "a_full": "Darja Semenistaja",
    "b_full": "Ipek Oz",
-   "p_a": 0.42957297090581875,
+   "p_a": 0.4295729709058189,
    "games": [
     94,
     21
@@ -105,8 +105,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-05T19:57:50.739439+00:00",
-   "odds_age_hours": 4.281486922777778,
+   "odds_updated_at": "2026-12-06T06:12:44.674487+00:00",
+   "odds_age_hours": 1.5943309408333335,
    "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
    "market_p_a": null,
    "market_p_b": null,
