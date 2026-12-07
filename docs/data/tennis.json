@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-07T00:23:34.294276",
+  "generated_at": "2026-12-07T13:49:48.757810",
   "version": "tennis-elo-v1",
   "history_matches": 23680,
   "backtest": {
@@ -39,7 +39,7 @@
   },
   "live": {
    "settled": 1003,
-   "pending": 0,
+   "pending": 12,
    "accuracy": 0.6420737786640079,
    "log_loss": 0.630271013660889
   },
@@ -48,12 +48,373 @@
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": true,
    "reason": "",
-   "updated_at": "2026-12-06T19:57:12.488414+00:00",
-   "age_hours": 4.439390517222222,
+   "updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "age_hours": 7.140421087222222,
    "snapshots": 0
   }
  },
- "upcoming": [],
+ "upcoming": [
+  {
+   "tour": "atp",
+   "date": "2026-12-09T14:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Pierluigi Basile",
+   "b": "Moise Kouame",
+   "a_full": "Pierluigi Basile",
+   "b_full": "Moise Kouame",
+   "p_a": 0.4548505029386904,
+   "games": [
+    2,
+    19
+   ],
+   "rating": [
+    1394,
+    1439
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-09T15:30:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Jan Kumstat",
+   "b": "Rei Sakamoto",
+   "a_full": "Jan Kumstat",
+   "b_full": "Rei Sakamoto",
+   "p_a": 0.19117638972805578,
+   "games": [
+    1,
+    39
+   ],
+   "rating": [
+    1434,
+    1685
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-09T19:30:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Darwin Blanch",
+   "b": "Federico Cina",
+   "a_full": "Darwin Blanch",
+   "b_full": "Federico Cina",
+   "p_a": 0.30715848684470926,
+   "games": [
+    20,
+    36
+   ],
+   "rating": [
+    1427,
+    1567
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-09T21:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Joel Josef Schwaerzler",
+   "b": "Martin Landaluce",
+   "a_full": "Joel Josef Schwaerzler",
+   "b_full": "Martin Landaluce",
+   "p_a": 0.32899719853585285,
+   "games": [
+    13,
+    59
+   ],
+   "rating": [
+    1328,
+    1460
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Federico Cina",
+   "b": "Martin Landaluce",
+   "a_full": "Federico Cina",
+   "b_full": "Martin Landaluce",
+   "p_a": 0.6415265342690055,
+   "games": [
+    36,
+    59
+   ],
+   "rating": [
+    1567,
+    1460
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Darwin Blanch",
+   "b": "Martin Landaluce",
+   "a_full": "Darwin Blanch",
+   "b_full": "Martin Landaluce",
+   "p_a": 0.44239652044384864,
+   "games": [
+    20,
+    59
+   ],
+   "rating": [
+    1427,
+    1460
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Joel Josef Schwaerzler",
+   "b": "Federico Cina",
+   "a_full": "Joel Josef Schwaerzler",
+   "b_full": "Federico Cina",
+   "p_a": 0.21505497677868213,
+   "games": [
+    13,
+    36
+   ],
+   "rating": [
+    1328,
+    1567
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Joel Josef Schwaerzler",
+   "b": "Darwin Blanch",
+   "a_full": "Joel Josef Schwaerzler",
+   "b_full": "Darwin Blanch",
+   "p_a": 0.381949312730841,
+   "games": [
+    13,
+    20
+   ],
+   "rating": [
+    1328,
+    1427
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Rei Sakamoto",
+   "b": "Moise Kouame",
+   "a_full": "Rei Sakamoto",
+   "b_full": "Moise Kouame",
+   "p_a": 0.8114634153864322,
+   "games": [
+    39,
+    19
+   ],
+   "rating": [
+    1685,
+    1439
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Jan Kumstat",
+   "b": "Moise Kouame",
+   "a_full": "Jan Kumstat",
+   "b_full": "Moise Kouame",
+   "p_a": 0.5042906150895365,
+   "games": [
+    1,
+    19
+   ],
+   "rating": [
+    1434,
+    1439
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Pierluigi Basile",
+   "b": "Rei Sakamoto",
+   "a_full": "Pierluigi Basile",
+   "b_full": "Rei Sakamoto",
+   "p_a": 0.16237820105514222,
+   "games": [
+    2,
+    39
+   ],
+   "rating": [
+    1394,
+    1685
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2026-12-10T06:00:00",
+   "tournament": "Next Gen ATP Finals",
+   "surface": "Hard",
+   "a": "Pierluigi Basile",
+   "b": "Jan Kumstat",
+   "a_full": "Pierluigi Basile",
+   "b_full": "Jan Kumstat",
+   "p_a": 0.45059816816540255,
+   "games": [
+    2,
+    1
+   ],
+   "rating": [
+    1394,
+    1434
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-07T06:41:23.241896+00:00",
+   "odds_age_hours": 7.140421087222222,
+   "odds_status": "Kurz pro tento zápas není ve zdroji nebo se nepodařilo ověřit shodu.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  }
+ ],
  "settled": [
   {
    "date": "2026-12-06T17:00:00",
