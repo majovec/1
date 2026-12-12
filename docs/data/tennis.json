@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-12T02:36:36.022961",
+  "generated_at": "2026-12-12T18:32:33.736801",
   "version": "tennis-elo-v1",
   "history_matches": 23692,
   "backtest": {
@@ -39,7 +39,7 @@
   },
   "live": {
    "settled": 1019,
-   "pending": 2,
+   "pending": 16,
    "accuracy": 0.6418056918547596,
    "log_loss": 0.6303827124078188
   },
@@ -47,43 +47,13 @@
   "odds": {
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": false,
-   "reason": "Zdroj kurzů je zastaralý (17.7 h; limit 12 h).",
-   "updated_at": "2026-12-11T08:56:59.804763+00:00",
-   "age_hours": 17.660060610555558,
+   "reason": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "age_hours": 13.243390883333333,
    "snapshots": 0
   }
  },
  "upcoming": [
-  {
-   "tour": "atp",
-   "date": "2026-12-12T19:00:00",
-   "tournament": "Next Gen ATP Finals",
-   "surface": "Hard",
-   "a": "Rei Sakamoto",
-   "b": "Martin Landaluce",
-   "a_full": "Rei Sakamoto",
-   "b_full": "Martin Landaluce",
-   "p_a": 0.6804257399035865,
-   "games": [
-    42,
-    62
-   ],
-   "rating": [
-    1662,
-    1521
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-11T08:56:59.804763+00:00",
-   "odds_age_hours": 17.660060610555558,
-   "odds_status": "Zdroj kurzů je zastaralý (17.7 h; limit 12 h).",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  },
   {
    "tour": "atp",
    "date": "2026-12-12T20:30:00",
@@ -105,9 +75,459 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-11T08:56:59.804763+00:00",
-   "odds_age_hours": 17.660060610555558,
-   "odds_status": "Zdroj kurzů je zastaralý (17.7 h; limit 12 h).",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-13T10:30:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Min Liu",
+   "b": "Aneta Kucmova",
+   "a_full": "Min Liu",
+   "b_full": "Aneta Kucmova",
+   "p_a": 0.3826650997272615,
+   "games": [
+    3,
+    12
+   ],
+   "rating": [
+    1351,
+    1488
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-13T12:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Liv Boulard",
+   "b": "Mina Hodzic",
+   "a_full": "Liv Boulard",
+   "b_full": "Mina Hodzic",
+   "p_a": 0.5029962258077918,
+   "games": [
+    3,
+    27
+   ],
+   "rating": [
+    1462,
+    1480
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-13T13:30:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Ekaterina Kazionova",
+   "b": "Aneta Laboutkova",
+   "a_full": "Ekaterina Kazionova",
+   "b_full": "Aneta Laboutkova",
+   "p_a": 0.5005076876673601,
+   "games": [
+    27,
+    8
+   ],
+   "rating": [
+    1364,
+    1367
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-13T15:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Tina Nadine Smith",
+   "b": "Diana Martynov",
+   "a_full": "Tina Nadine Smith",
+   "b_full": "Diana Martynov",
+   "p_a": 0.5863351456016122,
+   "games": [
+    19,
+    19
+   ],
+   "rating": [
+    1454,
+    1387
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Lucie Nguyen Tan",
+   "b": "Joanna Garland",
+   "a_full": "Lucie Nguyen Tan",
+   "b_full": "Joanna Garland",
+   "p_a": 0.3891628037154161,
+   "games": [
+    12,
+    56
+   ],
+   "rating": [
+    1584,
+    1621
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Lucrezia Stefanini",
+   "b": "Jenny Lim",
+   "a_full": "Lucrezia Stefanini",
+   "b_full": "Jenny Lim",
+   "p_a": 0.851889125625362,
+   "games": [
+    90,
+    4
+   ],
+   "rating": [
+    1692,
+    1353
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Julia Avdeeva",
+   "b": "Zhang Shuai",
+   "a_full": "Julia Avdeeva",
+   "b_full": "Zhang Shuai",
+   "p_a": 0.23496944231881733,
+   "games": [
+    9,
+    82
+   ],
+   "rating": [
+    1350,
+    1609
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Jil Teichmann",
+   "b": "Alice Tubello",
+   "a_full": "Jil Teichmann",
+   "b_full": "Alice Tubello",
+   "p_a": 0.459087222712725,
+   "games": [
+    50,
+    34
+   ],
+   "rating": [
+    1667,
+    1673
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Gina Feistel",
+   "b": "Greet Minnen",
+   "a_full": "Gina Feistel",
+   "b_full": "Greet Minnen",
+   "p_a": 0.5031777099241754,
+   "games": [
+    14,
+    50
+   ],
+   "rating": [
+    1581,
+    1600
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Tamara Korpatsch",
+   "b": "Anna-Lena Friedsam",
+   "a_full": "Tamara Korpatsch",
+   "b_full": "Anna-Lena Friedsam",
+   "p_a": 0.6028414250113728,
+   "games": [
+    82,
+    53
+   ],
+   "rating": [
+    1603,
+    1524
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Weronika Falkowska",
+   "b": "Ekaterina Alexandrova",
+   "a_full": "Weronika Falkowska",
+   "b_full": "Ekaterina Alexandrova",
+   "p_a": 0.30541935660404473,
+   "games": [
+    29,
+    93
+   ],
+   "rating": [
+    1610,
+    1777
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Polina Iatcenko",
+   "b": "Mia Ristic",
+   "a_full": "Polina Iatcenko",
+   "b_full": "Mia Ristic",
+   "p_a": 0.5587701287213485,
+   "games": [
+    38,
+    41
+   ],
+   "rating": [
+    1567,
+    1513
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Ekaterine Gorgodze",
+   "b": "Samira De Stefano",
+   "a_full": "Ekaterine Gorgodze",
+   "b_full": "Samira De Stefano",
+   "p_a": 0.42921038066986683,
+   "games": [
+    67,
+    14
+   ],
+   "rating": [
+    1496,
+    1559
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Jessika Ponchet",
+   "b": "Amandine Monnot",
+   "a_full": "Jessika Ponchet",
+   "b_full": "Amandine Monnot",
+   "p_a": 0.5233280878005989,
+   "games": [
+    35,
+    13
+   ],
+   "rating": [
+    1502,
+    1464
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2026-12-14T06:00:00",
+   "tournament": "Open BLS de Limoges",
+   "surface": "Hard",
+   "a": "Elsa Jacquemot",
+   "b": "Sara Sorribes Tormo",
+   "a_full": "Elsa Jacquemot",
+   "b_full": "Sara Sorribes Tormo",
+   "p_a": 0.47429063806515803,
+   "games": [
+    99,
+    41
+   ],
+   "rating": [
+    1553,
+    1555
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-12T05:17:57.529621+00:00",
+   "odds_age_hours": 13.243390883333333,
+   "odds_status": "Zdroj kurzů je zastaralý (13.2 h; limit 12 h).",
    "market_p_a": null,
    "market_p_b": null,
    "market_overround": null,
