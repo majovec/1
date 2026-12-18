@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-17T22:14:56.760375",
+  "generated_at": "2026-12-18T05:37:01.353894",
   "version": "tennis-elo-v1",
   "history_matches": 23722,
   "backtest": {
@@ -39,7 +39,7 @@
   },
   "live": {
    "settled": 1062,
-   "pending": 4,
+   "pending": 3,
    "accuracy": 0.64030131826742,
    "log_loss": 0.6322357205320674
   },
@@ -48,8 +48,8 @@
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": false,
    "reason": "Zdroj neobsahuje žádné platné kurzy.",
-   "updated_at": "2026-12-17T21:50:50.177200+00:00",
-   "age_hours": 0.4018286597222222,
+   "updated_at": "2026-12-18T04:16:52.864074+00:00",
+   "age_hours": 1.3356916166666666,
    "snapshots": 0
   }
  },
@@ -75,8 +75,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-17T21:50:50.177200+00:00",
-   "odds_age_hours": 0.4018286597222222,
+   "odds_updated_at": "2026-12-18T04:16:52.864074+00:00",
+   "odds_age_hours": 1.3356916166666666,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
@@ -105,8 +105,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-17T21:50:50.177200+00:00",
-   "odds_age_hours": 0.4018286597222222,
+   "odds_updated_at": "2026-12-18T04:16:52.864074+00:00",
+   "odds_age_hours": 1.3356916166666666,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
@@ -135,8 +135,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-17T21:50:50.177200+00:00",
-   "odds_age_hours": 0.4018286597222222,
+   "odds_updated_at": "2026-12-18T04:16:52.864074+00:00",
+   "odds_age_hours": 1.3356916166666666,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
@@ -165,8 +165,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-17T21:50:50.177200+00:00",
-   "odds_age_hours": 0.4018286597222222,
+   "odds_updated_at": "2026-12-18T04:16:52.864074+00:00",
+   "odds_age_hours": 1.3356916166666666,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
