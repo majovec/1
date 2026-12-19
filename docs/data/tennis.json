@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-19T00:40:58.473856",
+  "generated_at": "2026-12-19T09:25:37.534633",
   "version": "tennis-elo-v1",
   "history_matches": 23726,
   "backtest": {
@@ -48,8 +48,8 @@
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": false,
    "reason": "Zdroj neobsahuje žádné platné kurzy.",
-   "updated_at": "2026-12-18T21:39:40.962145+00:00",
-   "age_hours": 3.021531030833333,
+   "updated_at": "2026-12-19T04:11:51.146798+00:00",
+   "age_hours": 5.229552176388889,
    "snapshots": 0
   }
  },
@@ -75,8 +75,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-18T21:39:40.962145+00:00",
-   "odds_age_hours": 3.021531030833333,
+   "odds_updated_at": "2026-12-19T04:11:51.146798+00:00",
+   "odds_age_hours": 5.229552176388889,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
@@ -105,8 +105,8 @@
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-18T21:39:40.962145+00:00",
-   "odds_age_hours": 3.021531030833333,
+   "odds_updated_at": "2026-12-19T04:11:51.146798+00:00",
+   "odds_age_hours": 5.229552176388889,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
