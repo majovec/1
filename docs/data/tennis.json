@@ -1,24 +1,24 @@
 {
  "summary": {
-  "generated_at": "2026-12-18T13:00:15.320075",
+  "generated_at": "2026-12-19T00:40:58.473856",
   "version": "tennis-elo-v1",
-  "history_matches": 23723,
+  "history_matches": 23726,
   "backtest": {
-   "matches": 14638,
+   "matches": 14640,
    "weight": 0.0,
-   "accuracy": 0.6193469053149337,
-   "log_loss": 0.6487485823389854,
-   "naive_log_loss": 0.6931471805599452,
+   "accuracy": 0.6193989071038252,
+   "log_loss": 0.6487243742766426,
+   "naive_log_loss": 0.6931471805599453,
    "calibration": [
     {
-     "predicted": 0.5489893691829884,
-     "observed": 0.535984515220834,
-     "n": 5683
+     "predicted": 0.5489956742754215,
+     "observed": 0.5360661505981703,
+     "n": 5684
     },
     {
-     "predicted": 0.6466037631301519,
-     "observed": 0.6168306010928962,
-     "n": 4575
+     "predicted": 0.6466079745751665,
+     "observed": 0.6169143356643356,
+     "n": 4576
     },
     {
      "predicted": 0.7451641479623597,
@@ -38,45 +38,45 @@
    ]
   },
   "live": {
-   "settled": 1063,
-   "pending": 1,
-   "accuracy": 0.6406396989651929,
-   "log_loss": 0.6322617366838064
+   "settled": 1066,
+   "pending": 2,
+   "accuracy": 0.6416510318949343,
+   "log_loss": 0.631794645040681
   },
-  "history_to": "2026-12-18T10:35:00",
+  "history_to": "2026-12-18T15:35:00",
   "odds": {
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": false,
    "reason": "Zdroj neobsahuje žádné platné kurzy.",
-   "updated_at": "2026-12-18T12:06:09.787134+00:00",
-   "age_hours": 0.9015369280555555,
+   "updated_at": "2026-12-18T21:39:40.962145+00:00",
+   "age_hours": 3.021531030833333,
    "snapshots": 0
   }
  },
  "upcoming": [
   {
    "tour": "wta",
-   "date": "2026-12-18T15:00:00",
+   "date": "2026-12-19T16:30:00",
    "tournament": "Open BLS de Limoges",
    "surface": "Hard",
-   "a": "Jenny Lim",
-   "b": "Zhang Shuai",
-   "a_full": "Jenny Lim",
-   "b_full": "Zhang Shuai",
-   "p_a": 0.3660431498101457,
+   "a": "Zhang Shuai",
+   "b": "Ekaterina Alexandrova",
+   "a_full": "Zhang Shuai",
+   "b_full": "Ekaterina Alexandrova",
+   "p_a": 0.29344265074006554,
    "games": [
-    6,
-    84
+    85,
+    96
    ],
    "rating": [
-    1509,
-    1636
+    1649,
+    1812
    ],
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-18T12:06:09.787134+00:00",
-   "odds_age_hours": 0.9015369280555555,
+   "odds_updated_at": "2026-12-18T21:39:40.962145+00:00",
+   "odds_age_hours": 3.021531030833333,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
@@ -86,27 +86,27 @@
   },
   {
    "tour": "wta",
-   "date": "2026-12-18T16:30:00",
+   "date": "2026-12-19T18:30:00",
    "tournament": "Open BLS de Limoges",
    "surface": "Hard",
-   "a": "Alice Tubello",
-   "b": "Ekaterina Alexandrova",
-   "a_full": "Alice Tubello",
-   "b_full": "Ekaterina Alexandrova",
-   "p_a": 0.4151724854268561,
+   "a": "Greet Minnen",
+   "b": "Joanna Garland",
+   "a_full": "Greet Minnen",
+   "b_full": "Joanna Garland",
+   "p_a": 0.48707677877305255,
    "games": [
-    36,
-    95
+    53,
+    59
    ],
    "rating": [
-    1721,
-    1796
+    1683,
+    1676
    ],
    "odds_a": null,
    "odds_b": null,
    "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-18T12:06:09.787134+00:00",
-   "odds_age_hours": 0.9015369280555555,
+   "odds_updated_at": "2026-12-18T21:39:40.962145+00:00",
+   "odds_age_hours": 3.021531030833333,
    "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
    "market_p_a": null,
    "market_p_b": null,
@@ -116,6 +116,36 @@
   }
  ],
  "settled": [
+  {
+   "date": "2026-12-18T15:30:00",
+   "tour": "wta",
+   "a": "Alice Tubello",
+   "b": "Ekaterina Alexandrova",
+   "p_a": 0.4151724854268561,
+   "winner": "Ekaterina Alexandrova",
+   "correct": true,
+   "p_winner": 0.5848275145731439
+  },
+  {
+   "date": "2026-12-18T14:00:00",
+   "tour": "wta",
+   "a": "Jenny Lim",
+   "b": "Zhang Shuai",
+   "p_a": 0.3660431498101457,
+   "winner": "Zhang Shuai",
+   "correct": true,
+   "p_winner": 0.6339568501898543
+  },
+  {
+   "date": "2026-12-18T13:00:00",
+   "tour": "wta",
+   "a": "Jessika Ponchet",
+   "b": "Joanna Garland",
+   "p_a": 0.33412466448316946,
+   "winner": "Joanna Garland",
+   "correct": true,
+   "p_winner": 0.6658753355168305
+  },
   {
    "date": "2026-12-18T06:00:00",
    "tour": "wta",
@@ -199,6 +229,26 @@
   {
    "date": "2026-12-16T06:00:00",
    "tour": "wta",
+   "a": "Jessika Ponchet",
+   "b": "Amandine Monnot",
+   "p_a": 0.5233280878005989,
+   "winner": "Jessika Ponchet",
+   "correct": true,
+   "p_winner": 0.5233280878005989
+  },
+  {
+   "date": "2026-12-16T06:00:00",
+   "tour": "wta",
+   "a": "Elsa Jacquemot",
+   "b": "Sara Sorribes Tormo",
+   "p_a": 0.47429063806515803,
+   "winner": "Sara Sorribes Tormo",
+   "correct": true,
+   "p_winner": 0.525709361934842
+  },
+  {
+   "date": "2026-12-16T06:00:00",
+   "tour": "wta",
    "a": "Vendula Valdmannova",
    "b": "Tina Nadine Smith",
    "p_a": 0.5962391333216511,
@@ -219,12 +269,12 @@
   {
    "date": "2026-12-16T06:00:00",
    "tour": "wta",
-   "a": "Elsa Jacquemot",
-   "b": "Sara Sorribes Tormo",
-   "p_a": 0.47429063806515803,
-   "winner": "Sara Sorribes Tormo",
+   "a": "Julia Avdeeva",
+   "b": "Zhang Shuai",
+   "p_a": 0.2349694423188174,
+   "winner": "Zhang Shuai",
    "correct": true,
-   "p_winner": 0.525709361934842
+   "p_winner": 0.7650305576811827
   },
   {
    "date": "2026-12-16T06:00:00",
@@ -237,34 +287,14 @@
    "p_winner": 0.4127330708758316
   },
   {
-   "date": "2026-12-16T06:00:00",
-   "tour": "wta",
-   "a": "Jessika Ponchet",
-   "b": "Amandine Monnot",
-   "p_a": 0.5233280878005989,
-   "winner": "Jessika Ponchet",
-   "correct": true,
-   "p_winner": 0.5233280878005989
-  },
-  {
-   "date": "2026-12-16T06:00:00",
-   "tour": "wta",
-   "a": "Julia Avdeeva",
-   "b": "Zhang Shuai",
-   "p_a": 0.2349694423188174,
-   "winner": "Zhang Shuai",
-   "correct": true,
-   "p_winner": 0.7650305576811827
-  },
-  {
    "date": "2026-12-15T06:00:00",
    "tour": "wta",
-   "a": "Polina Iatcenko",
-   "b": "Mia Ristic",
-   "p_a": 0.5587701287213485,
-   "winner": "Mia Ristic",
-   "correct": false,
-   "p_winner": 0.44122987127865154
+   "a": "Weronika Falkowska",
+   "b": "Ekaterina Alexandrova",
+   "p_a": 0.30541935660404473,
+   "winner": "Ekaterina Alexandrova",
+   "correct": true,
+   "p_winner": 0.6945806433959553
   },
   {
    "date": "2026-12-15T06:00:00",
@@ -289,16 +319,6 @@
   {
    "date": "2026-12-15T06:00:00",
    "tour": "wta",
-   "a": "Ekaterine Gorgodze",
-   "b": "Samira De Stefano",
-   "p_a": 0.42921038066986683,
-   "winner": "Ekaterine Gorgodze",
-   "correct": false,
-   "p_winner": 0.42921038066986683
-  },
-  {
-   "date": "2026-12-15T06:00:00",
-   "tour": "wta",
    "a": "Julia Avdeeva",
    "b": "Zhang Shuai",
    "p_a": 0.23496944231881733,
@@ -309,22 +329,22 @@
   {
    "date": "2026-12-15T06:00:00",
    "tour": "wta",
-   "a": "Jil Teichmann",
-   "b": "Alice Tubello",
-   "p_a": 0.459087222712725,
-   "winner": "Alice Tubello",
-   "correct": true,
-   "p_winner": 0.540912777287275
+   "a": "Polina Iatcenko",
+   "b": "Mia Ristic",
+   "p_a": 0.5587701287213485,
+   "winner": "Mia Ristic",
+   "correct": false,
+   "p_winner": 0.44122987127865154
   },
   {
    "date": "2026-12-15T06:00:00",
    "tour": "wta",
-   "a": "Weronika Falkowska",
-   "b": "Ekaterina Alexandrova",
-   "p_a": 0.30541935660404473,
-   "winner": "Ekaterina Alexandrova",
-   "correct": true,
-   "p_winner": 0.6945806433959553
+   "a": "Ekaterine Gorgodze",
+   "b": "Samira De Stefano",
+   "p_a": 0.42921038066986683,
+   "winner": "Ekaterine Gorgodze",
+   "correct": false,
+   "p_winner": 0.42921038066986683
   },
   {
    "date": "2026-12-15T06:00:00",
@@ -345,6 +365,16 @@
    "winner": "Vendula Valdmannova",
    "correct": true,
    "p_winner": 0.5962391333216511
+  },
+  {
+   "date": "2026-12-15T06:00:00",
+   "tour": "wta",
+   "a": "Jil Teichmann",
+   "b": "Alice Tubello",
+   "p_a": 0.459087222712725,
+   "winner": "Alice Tubello",
+   "correct": true,
+   "p_winner": 0.540912777287275
   },
   {
    "date": "2026-12-15T06:00:00",
@@ -439,12 +469,12 @@
   {
    "date": "2026-12-14T06:00:00",
    "tour": "wta",
-   "a": "Ekaterine Gorgodze",
-   "b": "Samira De Stefano",
-   "p_a": 0.42921038066986683,
-   "winner": "Ekaterine Gorgodze",
+   "a": "Polina Iatcenko",
+   "b": "Mia Ristic",
+   "p_a": 0.5587701287213485,
+   "winner": "Mia Ristic",
    "correct": false,
-   "p_winner": 0.42921038066986683
+   "p_winner": 0.44122987127865154
   },
   {
    "date": "2026-12-14T06:00:00",
@@ -455,6 +485,16 @@
    "winner": "Ekaterina Alexandrova",
    "correct": true,
    "p_winner": 0.6945806433959553
+  },
+  {
+   "date": "2026-12-14T06:00:00",
+   "tour": "wta",
+   "a": "Ekaterine Gorgodze",
+   "b": "Samira De Stefano",
+   "p_a": 0.42921038066986683,
+   "winner": "Ekaterine Gorgodze",
+   "correct": false,
+   "p_winner": 0.42921038066986683
   },
   {
    "date": "2026-12-14T06:00:00",
@@ -475,16 +515,6 @@
    "winner": "Sara Sorribes Tormo",
    "correct": true,
    "p_winner": 0.525709361934842
-  },
-  {
-   "date": "2026-12-14T06:00:00",
-   "tour": "wta",
-   "a": "Polina Iatcenko",
-   "b": "Mia Ristic",
-   "p_a": 0.5587701287213485,
-   "winner": "Mia Ristic",
-   "correct": false,
-   "p_winner": 0.44122987127865154
   },
   {
    "date": "2026-12-13T17:00:00",
@@ -559,22 +589,22 @@
   {
    "date": "2026-12-11T06:00:00",
    "tour": "atp",
+   "a": "Pierluigi Basile",
+   "b": "Jan Kumstat",
+   "p_a": 0.2375864124939356,
+   "winner": "Jan Kumstat",
+   "correct": true,
+   "p_winner": 0.7624135875060644
+  },
+  {
+   "date": "2026-12-11T06:00:00",
+   "tour": "atp",
    "a": "Rei Sakamoto",
    "b": "Moise Kouame",
    "p_a": 0.7405406302148936,
    "winner": "Rei Sakamoto",
    "correct": true,
    "p_winner": 0.7405406302148936
-  },
-  {
-   "date": "2026-12-11T06:00:00",
-   "tour": "atp",
-   "a": "Federico Cina",
-   "b": "Martin Landaluce",
-   "p_a": 0.5609169361958826,
-   "winner": "Martin Landaluce",
-   "correct": false,
-   "p_winner": 0.43908306380411743
   },
   {
    "date": "2026-12-11T06:00:00",
@@ -589,52 +619,12 @@
   {
    "date": "2026-12-11T06:00:00",
    "tour": "atp",
-   "a": "Pierluigi Basile",
-   "b": "Jan Kumstat",
-   "p_a": 0.2375864124939356,
-   "winner": "Jan Kumstat",
-   "correct": true,
-   "p_winner": 0.7624135875060644
-  },
-  {
-   "date": "2026-12-10T06:00:00",
-   "tour": "atp",
-   "a": "Pierluigi Basile",
-   "b": "Jan Kumstat",
-   "p_a": 0.255917072216421,
-   "winner": "Jan Kumstat",
-   "correct": true,
-   "p_winner": 0.744082927783579
-  },
-  {
-   "date": "2026-12-10T06:00:00",
-   "tour": "atp",
-   "a": "Pierluigi Basile",
-   "b": "Rei Sakamoto",
-   "p_a": 0.15745183718781808,
-   "winner": "Rei Sakamoto",
-   "correct": true,
-   "p_winner": 0.8425481628121819
-  },
-  {
-   "date": "2026-12-10T06:00:00",
-   "tour": "atp",
-   "a": "Jan Kumstat",
-   "b": "Moise Kouame",
-   "p_a": 0.5957606341992467,
-   "winner": "Jan Kumstat",
-   "correct": true,
-   "p_winner": 0.5957606341992467
-  },
-  {
-   "date": "2026-12-10T06:00:00",
-   "tour": "atp",
-   "a": "Rei Sakamoto",
-   "b": "Moise Kouame",
-   "p_a": 0.7306344622980928,
-   "winner": "Rei Sakamoto",
-   "correct": true,
-   "p_winner": 0.7306344622980928
+   "a": "Federico Cina",
+   "b": "Martin Landaluce",
+   "p_a": 0.5609169361958826,
+   "winner": "Martin Landaluce",
+   "correct": false,
+   "p_winner": 0.43908306380411743
   },
   {
    "date": "2026-12-10T06:00:00",
@@ -649,12 +639,12 @@
   {
    "date": "2026-12-10T06:00:00",
    "tour": "atp",
-   "a": "Joel Josef Schwaerzler",
-   "b": "Federico Cina",
-   "p_a": 0.2588111738456391,
-   "winner": "Joel Josef Schwaerzler",
+   "a": "Federico Cina",
+   "b": "Martin Landaluce",
+   "p_a": 0.5840526893927047,
+   "winner": "Martin Landaluce",
    "correct": false,
-   "p_winner": 0.2588111738456391
+   "p_winner": 0.4159473106072953
   },
   {
    "date": "2026-12-10T06:00:00",
@@ -669,12 +659,52 @@
   {
    "date": "2026-12-10T06:00:00",
    "tour": "atp",
-   "a": "Federico Cina",
-   "b": "Martin Landaluce",
-   "p_a": 0.5840526893927047,
-   "winner": "Martin Landaluce",
+   "a": "Joel Josef Schwaerzler",
+   "b": "Federico Cina",
+   "p_a": 0.2588111738456391,
+   "winner": "Joel Josef Schwaerzler",
    "correct": false,
-   "p_winner": 0.4159473106072953
+   "p_winner": 0.2588111738456391
+  },
+  {
+   "date": "2026-12-10T06:00:00",
+   "tour": "atp",
+   "a": "Pierluigi Basile",
+   "b": "Jan Kumstat",
+   "p_a": 0.255917072216421,
+   "winner": "Jan Kumstat",
+   "correct": true,
+   "p_winner": 0.744082927783579
+  },
+  {
+   "date": "2026-12-10T06:00:00",
+   "tour": "atp",
+   "a": "Rei Sakamoto",
+   "b": "Moise Kouame",
+   "p_a": 0.7306344622980928,
+   "winner": "Rei Sakamoto",
+   "correct": true,
+   "p_winner": 0.7306344622980928
+  },
+  {
+   "date": "2026-12-10T06:00:00",
+   "tour": "atp",
+   "a": "Jan Kumstat",
+   "b": "Moise Kouame",
+   "p_a": 0.5957606341992467,
+   "winner": "Jan Kumstat",
+   "correct": true,
+   "p_winner": 0.5957606341992467
+  },
+  {
+   "date": "2026-12-10T06:00:00",
+   "tour": "atp",
+   "a": "Pierluigi Basile",
+   "b": "Rei Sakamoto",
+   "p_a": 0.15745183718781808,
+   "winner": "Rei Sakamoto",
+   "correct": true,
+   "p_winner": 0.8425481628121819
   },
   {
    "date": "2026-12-09T21:00:00",
@@ -749,22 +779,22 @@
   {
    "date": "2026-12-05T16:30:00",
    "tour": "wta",
-   "a": "Teodora Kostovic",
-   "b": "Clara Burel",
-   "p_a": 0.18443936993233953,
-   "winner": "Clara Burel",
-   "correct": true,
-   "p_winner": 0.8155606300676604
-  },
-  {
-   "date": "2026-12-05T16:30:00",
-   "tour": "wta",
    "a": "Ipek Oz",
    "b": "Laura Pigossi",
    "p_a": 0.6489283910361072,
    "winner": "Ipek Oz",
    "correct": true,
    "p_winner": 0.6489283910361072
+  },
+  {
+   "date": "2026-12-05T16:30:00",
+   "tour": "wta",
+   "a": "Teodora Kostovic",
+   "b": "Clara Burel",
+   "p_a": 0.18443936993233953,
+   "winner": "Clara Burel",
+   "correct": true,
+   "p_winner": 0.8155606300676604
   },
   {
    "date": "2026-12-05T15:00:00",
@@ -889,42 +919,12 @@
   {
    "date": "2026-12-03T06:00:00",
    "tour": "wta",
-   "a": "Darja Semenistaja",
-   "b": "Fernanda Labrana",
-   "p_a": 0.512797549357385,
-   "winner": "Darja Semenistaja",
-   "correct": true,
-   "p_winner": 0.512797549357385
-  },
-  {
-   "date": "2026-12-03T06:00:00",
-   "tour": "wta",
-   "a": "Mell Reasco Gonzalez",
-   "b": "Valeriya Strakhova",
-   "p_a": 0.2729557816922428,
-   "winner": "Valeriya Strakhova",
-   "correct": true,
-   "p_winner": 0.7270442183077572
-  },
-  {
-   "date": "2026-12-03T06:00:00",
-   "tour": "wta",
    "a": "Diletta Cherubini",
    "b": "Abigail Rencheli",
    "p_a": 0.3381235040062585,
    "winner": "Diletta Cherubini",
    "correct": false,
    "p_winner": 0.3381235040062585
-  },
-  {
-   "date": "2026-12-03T06:00:00",
-   "tour": "wta",
-   "a": "Miriana Tona",
-   "b": "Marie Vogt",
-   "p_a": 0.4102688178987065,
-   "winner": "Marie Vogt",
-   "correct": true,
-   "p_winner": 0.5897311821012935
   },
   {
    "date": "2026-12-03T06:00:00",
@@ -939,12 +939,42 @@
   {
    "date": "2026-12-03T06:00:00",
    "tour": "wta",
+   "a": "Miriana Tona",
+   "b": "Marie Vogt",
+   "p_a": 0.4102688178987065,
+   "winner": "Marie Vogt",
+   "correct": true,
+   "p_winner": 0.5897311821012935
+  },
+  {
+   "date": "2026-12-03T06:00:00",
+   "tour": "wta",
    "a": "Aliona Falei",
    "b": "Elsa Jacquemot",
    "p_a": 0.5528907805318916,
    "winner": "Aliona Falei",
    "correct": true,
    "p_winner": 0.5528907805318916
+  },
+  {
+   "date": "2026-12-03T06:00:00",
+   "tour": "wta",
+   "a": "Mell Reasco Gonzalez",
+   "b": "Valeriya Strakhova",
+   "p_a": 0.2729557816922428,
+   "winner": "Valeriya Strakhova",
+   "correct": true,
+   "p_winner": 0.7270442183077572
+  },
+  {
+   "date": "2026-12-03T06:00:00",
+   "tour": "wta",
+   "a": "Darja Semenistaja",
+   "b": "Fernanda Labrana",
+   "p_a": 0.512797549357385,
+   "winner": "Darja Semenistaja",
+   "correct": true,
+   "p_winner": 0.512797549357385
   },
   {
    "date": "2026-12-02T18:00:00",
@@ -969,22 +999,22 @@
   {
    "date": "2026-12-02T16:30:00",
    "tour": "wta",
-   "a": "Anastasia Zolotareva",
-   "b": "Zhibek Kulambayeva",
-   "p_a": 0.424119784845314,
-   "winner": "Anastasia Zolotareva",
-   "correct": false,
-   "p_winner": 0.424119784845314
-  },
-  {
-   "date": "2026-12-02T16:30:00",
-   "tour": "wta",
    "a": "Polona Hercog",
    "b": "Ipek Oz",
    "p_a": 0.6824820564382377,
    "winner": "Ipek Oz",
    "correct": false,
    "p_winner": 0.31751794356176233
+  },
+  {
+   "date": "2026-12-02T16:30:00",
+   "tour": "wta",
+   "a": "Anastasia Zolotareva",
+   "b": "Zhibek Kulambayeva",
+   "p_a": 0.424119784845314,
+   "winner": "Anastasia Zolotareva",
+   "correct": false,
+   "p_winner": 0.424119784845314
   },
   {
    "date": "2026-12-02T15:30:00",
@@ -999,12 +1029,32 @@
   {
    "date": "2026-12-02T06:00:00",
    "tour": "wta",
+   "a": "Mariam Bolkvadze",
+   "b": "Veronika Podrez",
+   "p_a": 0.5301236493319136,
+   "winner": "Veronika Podrez",
+   "correct": false,
+   "p_winner": 0.4698763506680864
+  },
+  {
+   "date": "2026-12-02T06:00:00",
+   "tour": "wta",
    "a": "Lisa Pigato",
    "b": "Elena Pridankina",
    "p_a": 0.5874364674085616,
    "winner": "Elena Pridankina",
    "correct": false,
    "p_winner": 0.4125635325914384
+  },
+  {
+   "date": "2026-12-02T06:00:00",
+   "tour": "wta",
+   "a": "Diana Martynov",
+   "b": "Katarina Zavatska",
+   "p_a": 0.35810067550167907,
+   "winner": "Katarina Zavatska",
+   "correct": true,
+   "p_winner": 0.6418993244983209
   },
   {
    "date": "2026-12-02T06:00:00",
@@ -1025,26 +1075,6 @@
    "winner": "Teodora Kostovic",
    "correct": true,
    "p_winner": 0.6089704728099928
-  },
-  {
-   "date": "2026-12-02T06:00:00",
-   "tour": "wta",
-   "a": "Mariam Bolkvadze",
-   "b": "Veronika Podrez",
-   "p_a": 0.5301236493319136,
-   "winner": "Veronika Podrez",
-   "correct": false,
-   "p_winner": 0.4698763506680864
-  },
-  {
-   "date": "2026-12-02T06:00:00",
-   "tour": "wta",
-   "a": "Diana Martynov",
-   "b": "Katarina Zavatska",
-   "p_a": 0.35810067550167907,
-   "winner": "Katarina Zavatska",
-   "correct": true,
-   "p_winner": 0.6418993244983209
   },
   {
    "date": "2026-12-01T20:30:00",
@@ -1085,36 +1115,6 @@
    "winner": "Fernanda Labrana",
    "correct": false,
    "p_winner": 0.39792448977138906
-  },
-  {
-   "date": "2026-12-01T06:00:00",
-   "tour": "wta",
-   "a": "Greet Minnen",
-   "b": "Lidia Encheva",
-   "p_a": 0.5876090233454033,
-   "winner": "Greet Minnen",
-   "correct": true,
-   "p_winner": 0.5876090233454033
-  },
-  {
-   "date": "2026-12-01T06:00:00",
-   "tour": "wta",
-   "a": "Mariam Bolkvadze",
-   "b": "Veronika Podrez",
-   "p_a": 0.5301236493319136,
-   "winner": "Veronika Podrez",
-   "correct": false,
-   "p_winner": 0.4698763506680864
-  },
-  {
-   "date": "2026-12-01T06:00:00",
-   "tour": "wta",
-   "a": "Liv Boulard",
-   "b": "Elsa Jacquemot",
-   "p_a": 0.44336441131906407,
-   "winner": "Elsa Jacquemot",
-   "correct": true,
-   "p_winner": 0.556635588680936
   }
  ]
 }
