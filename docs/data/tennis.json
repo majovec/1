@@ -1,27 +1,27 @@
 {
  "summary": {
-  "generated_at": "2026-12-20T12:37:08.389993",
+  "generated_at": "2026-12-20T19:24:36.686803",
   "version": "tennis-elo-v1",
-  "history_matches": 23728,
+  "history_matches": 23729,
   "backtest": {
-   "matches": 14642,
+   "matches": 14643,
    "weight": 0.0,
-   "accuracy": 0.6194508946865183,
-   "log_loss": 0.648705082599896,
-   "naive_log_loss": 0.6931471805599453,
+   "accuracy": 0.6194768831523595,
+   "log_loss": 0.6486914886215946,
+   "naive_log_loss": 0.6931471805599452,
    "calibration": [
     {
-     "predicted": 0.5489893290769962,
+     "predicted": 0.548989329076996,
      "observed": 0.5361477572559367,
      "n": 5685
     },
     {
-     "predicted": 0.6466079745751665,
-     "observed": 0.6169143356643356,
-     "n": 4576
+     "predicted": 0.6466060616123773,
+     "observed": 0.6169980336464933,
+     "n": 4577
     },
     {
-     "predicted": 0.7451502356024668,
+     "predicted": 0.7451502356024666,
      "observed": 0.6854054054054054,
      "n": 2775
     },
@@ -38,54 +38,33 @@
    ]
   },
   "live": {
-   "settled": 1068,
-   "pending": 1,
-   "accuracy": 0.6423220973782772,
-   "log_loss": 0.6315618648230307
+   "settled": 1069,
+   "pending": 0,
+   "accuracy": 0.6426566884939195,
+   "log_loss": 0.6313916932547509
   },
-  "history_to": "2026-12-19T17:40:00",
+  "history_to": "2026-12-20T15:00:00",
   "odds": {
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": false,
    "reason": "Zdroj neobsahuje žádné platné kurzy.",
-   "updated_at": "2026-12-20T11:44:12.760859+00:00",
-   "age_hours": 0.8821192038888889,
+   "updated_at": "2026-12-20T16:56:30.120048+00:00",
+   "age_hours": 2.4684907652777777,
    "snapshots": 0
   }
  },
- "upcoming": [
+ "upcoming": [],
+ "settled": [
   {
-   "tour": "wta",
    "date": "2026-12-20T15:30:00",
-   "tournament": "Open BLS de Limoges",
-   "surface": "Hard",
+   "tour": "wta",
    "a": "Joanna Garland",
    "b": "Ekaterina Alexandrova",
-   "a_full": "Joanna Garland",
-   "b_full": "Ekaterina Alexandrova",
    "p_a": 0.36214765611004046,
-   "games": [
-    60,
-    97
-   ],
-   "rating": [
-    1700,
-    1823
-   ],
-   "odds_a": null,
-   "odds_b": null,
-   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
-   "odds_updated_at": "2026-12-20T11:44:12.760859+00:00",
-   "odds_age_hours": 0.8821192038888889,
-   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
-   "market_p_a": null,
-   "market_p_b": null,
-   "market_overround": null,
-   "edge_a": null,
-   "edge_b": null
-  }
- ],
- "settled": [
+   "winner": "Ekaterina Alexandrova",
+   "correct": true,
+   "p_winner": 0.6378523438899595
+  },
   {
    "date": "2026-12-19T18:30:00",
    "tour": "wta",
@@ -249,12 +228,12 @@
   {
    "date": "2026-12-16T06:00:00",
    "tour": "wta",
-   "a": "Julia Avdeeva",
-   "b": "Zhang Shuai",
-   "p_a": 0.2349694423188174,
-   "winner": "Zhang Shuai",
-   "correct": true,
-   "p_winner": 0.7650305576811827
+   "a": "Jenny Lim",
+   "b": "Aneta Kucmova",
+   "p_a": 0.4127330708758316,
+   "winner": "Jenny Lim",
+   "correct": false,
+   "p_winner": 0.4127330708758316
   },
   {
    "date": "2026-12-16T06:00:00",
@@ -269,12 +248,12 @@
   {
    "date": "2026-12-16T06:00:00",
    "tour": "wta",
-   "a": "Jenny Lim",
-   "b": "Aneta Kucmova",
-   "p_a": 0.4127330708758316,
-   "winner": "Jenny Lim",
-   "correct": false,
-   "p_winner": 0.4127330708758316
+   "a": "Julia Avdeeva",
+   "b": "Zhang Shuai",
+   "p_a": 0.2349694423188174,
+   "winner": "Zhang Shuai",
+   "correct": true,
+   "p_winner": 0.7650305576811827
   },
   {
    "date": "2026-12-15T06:00:00",
@@ -1075,16 +1054,6 @@
    "winner": "Mell Reasco Gonzalez",
    "correct": false,
    "p_winner": 0.45646150907618643
-  },
-  {
-   "date": "2026-12-01T19:00:00",
-   "tour": "wta",
-   "a": "Camila Romero",
-   "b": "Marie Vogt",
-   "p_a": 0.39764367880499574,
-   "winner": "Marie Vogt",
-   "correct": true,
-   "p_winner": 0.6023563211950043
   }
  ]
 }
