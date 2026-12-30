@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-30T06:49:22.444323",
+  "generated_at": "2026-12-30T17:08:51.208687",
   "version": "tennis-elo-v1",
   "history_matches": 23729,
   "backtest": {
@@ -48,8 +48,8 @@
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": false,
    "reason": "Zdroj neobsahuje žádné platné kurzy.",
-   "updated_at": "2026-12-30T05:18:02.723139+00:00",
-   "age_hours": 1.5221447733333333,
+   "updated_at": "2026-12-30T13:46:16.097015+00:00",
+   "age_hours": 3.3764199088888893,
    "snapshots": 0
   }
  },
