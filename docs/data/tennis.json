@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-30T17:08:51.208687",
+  "generated_at": "2026-12-30T23:46:08.245644",
   "version": "tennis-elo-v1",
   "history_matches": 23729,
   "backtest": {
@@ -49,7 +49,7 @@
    "available": false,
    "reason": "Zdroj neobsahuje žádné platné kurzy.",
    "updated_at": "2026-12-30T13:46:16.097015+00:00",
-   "age_hours": 3.3764199088888893,
+   "age_hours": 9.997819063611113,
    "snapshots": 0
   }
  },
