@@ -1,6 +1,6 @@
 {
  "summary": {
-  "generated_at": "2026-12-30T23:46:08.245644",
+  "generated_at": "2026-12-31T06:49:58.741372",
   "version": "tennis-elo-v1",
   "history_matches": 23729,
   "backtest": {
@@ -39,7 +39,7 @@
   },
   "live": {
    "settled": 1069,
-   "pending": 0,
+   "pending": 20,
    "accuracy": 0.6426566884939195,
    "log_loss": 0.6313916932547509
   },
@@ -48,12 +48,613 @@
    "source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
    "available": false,
    "reason": "Zdroj neobsahuje žádné platné kurzy.",
-   "updated_at": "2026-12-30T13:46:16.097015+00:00",
-   "age_hours": 9.997819063611113,
+   "updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "age_hours": 1.488262988888889,
    "snapshots": 0
   }
  },
- "upcoming": [],
+ "upcoming": [
+  {
+   "tour": "atp",
+   "date": "2027-01-01T01:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Maddison Inglis",
+   "b": "Aliaksandra Sasnovich",
+   "a_full": "Maddison Inglis",
+   "b_full": "Aliaksandra Sasnovich",
+   "p_a": 0.4798433441582736,
+   "games": [
+    27,
+    54
+   ],
+   "rating": [
+    1553,
+    1587
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T01:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Kristina Liutova",
+   "b": "Lizette Cabrera",
+   "a_full": "Kristina Liutova",
+   "b_full": "Lizette Cabrera",
+   "p_a": 0.7380335233692873,
+   "games": [
+    4,
+    7
+   ],
+   "rating": [
+    1597,
+    1383
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T01:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Kayla Day",
+   "b": "Jodie Burrage",
+   "a_full": "Kayla Day",
+   "b_full": "Jodie Burrage",
+   "p_a": 0.7272922765758133,
+   "games": [
+    18,
+    11
+   ],
+   "rating": [
+    1583,
+    1398
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T01:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Maddison Inglis",
+   "b": "Aliaksandra Sasnovich",
+   "a_full": "Maddison Inglis",
+   "b_full": "Aliaksandra Sasnovich",
+   "p_a": 0.2898766951405208,
+   "games": [
+    56,
+    106
+   ],
+   "rating": [
+    1597,
+    1763
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T01:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Kristina Liutova",
+   "b": "Lizette Cabrera",
+   "a_full": "Kristina Liutova",
+   "b_full": "Lizette Cabrera",
+   "p_a": 0.8917978321024896,
+   "games": [
+    9,
+    25
+   ],
+   "rating": [
+    1794,
+    1428
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T01:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Kayla Day",
+   "b": "Jodie Burrage",
+   "a_full": "Kayla Day",
+   "b_full": "Jodie Burrage",
+   "p_a": 0.8300226619973483,
+   "games": [
+    41,
+    20
+   ],
+   "rating": [
+    1587,
+    1289
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Rebecca Sramkova",
+   "b": "Polina Kudermetova",
+   "a_full": "Rebecca Sramkova",
+   "b_full": "Polina Kudermetova",
+   "p_a": 0.32743742853086655,
+   "games": [
+    39,
+    31
+   ],
+   "rating": [
+    1470,
+    1602
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Lucia Bronzetti",
+   "b": "Tahlia Kokkinis",
+   "a_full": "Lucia Bronzetti",
+   "b_full": "Tahlia Kokkinis",
+   "p_a": 0.6606504413070453,
+   "games": [
+    30,
+    2
+   ],
+   "rating": [
+    1532,
+    1375
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Noma Noha Akugue",
+   "b": "Anastasiia Sobolieva",
+   "a_full": "Noma Noha Akugue",
+   "b_full": "Anastasiia Sobolieva",
+   "p_a": 0.39204011717894893,
+   "games": [
+    6,
+    6
+   ],
+   "rating": [
+    1347,
+    1485
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Olivia Gadecki",
+   "b": "Oleksandra Oliynykova",
+   "a_full": "Olivia Gadecki",
+   "b_full": "Oleksandra Oliynykova",
+   "p_a": 0.6028475981029603,
+   "games": [
+    15,
+    18
+   ],
+   "rating": [
+    1498,
+    1432
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Rebecca Sramkova",
+   "b": "Polina Kudermetova",
+   "a_full": "Rebecca Sramkova",
+   "b_full": "Polina Kudermetova",
+   "p_a": 0.40163721916350187,
+   "games": [
+    77,
+    87
+   ],
+   "rating": [
+    1623,
+    1695
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Lucia Bronzetti",
+   "b": "Tahlia Kokkinis",
+   "a_full": "Lucia Bronzetti",
+   "b_full": "Tahlia Kokkinis",
+   "p_a": 0.727765728444538,
+   "games": [
+    90,
+    3
+   ],
+   "rating": [
+    1578,
+    1385
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Noma Noha Akugue",
+   "b": "Anastasiia Sobolieva",
+   "a_full": "Noma Noha Akugue",
+   "b_full": "Anastasiia Sobolieva",
+   "p_a": 0.69700710037886,
+   "games": [
+    65,
+    27
+   ],
+   "rating": [
+    1642,
+    1496
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T02:30:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Olivia Gadecki",
+   "b": "Oleksandra Oliynykova",
+   "a_full": "Olivia Gadecki",
+   "b_full": "Oleksandra Oliynykova",
+   "p_a": 0.34769484998104444,
+   "games": [
+    22,
+    85
+   ],
+   "rating": [
+    1487,
+    1622
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T04:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Storm Hunter",
+   "b": "Zhang Shuai",
+   "a_full": "Storm Hunter",
+   "b_full": "Zhang Shuai",
+   "p_a": 0.7355816509211279,
+   "games": [
+    27,
+    34
+   ],
+   "rating": [
+    1643,
+    1482
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T04:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Katarzyna Kawa",
+   "b": "Jil Teichmann",
+   "a_full": "Katarzyna Kawa",
+   "b_full": "Jil Teichmann",
+   "p_a": 0.43301940619187085,
+   "games": [
+    28,
+    17
+   ],
+   "rating": [
+    1477,
+    1578
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "atp",
+   "date": "2027-01-01T04:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Teodora Kostovic",
+   "b": "Maria Timofeeva",
+   "a_full": "Teodora Kostovic",
+   "b_full": "Maria Timofeeva",
+   "p_a": 0.42313878361809665,
+   "games": [
+    13,
+    18
+   ],
+   "rating": [
+    1528,
+    1577
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T04:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Storm Hunter",
+   "b": "Zhang Shuai",
+   "a_full": "Storm Hunter",
+   "b_full": "Zhang Shuai",
+   "p_a": 0.517284552509615,
+   "games": [
+    43,
+    86
+   ],
+   "rating": [
+    1642,
+    1638
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T04:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Katarzyna Kawa",
+   "b": "Jil Teichmann",
+   "a_full": "Katarzyna Kawa",
+   "b_full": "Jil Teichmann",
+   "p_a": 0.48244239016221657,
+   "games": [
+    81,
+    51
+   ],
+   "rating": [
+    1590,
+    1642
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  },
+  {
+   "tour": "wta",
+   "date": "2027-01-01T04:00:00",
+   "tournament": "Brisbane International presented by ANZ",
+   "surface": "Hard",
+   "a": "Teodora Kostovic",
+   "b": "Maria Timofeeva",
+   "a_full": "Teodora Kostovic",
+   "b_full": "Maria Timofeeva",
+   "p_a": 0.32131021437597296,
+   "games": [
+    71,
+    73
+   ],
+   "rating": [
+    1624,
+    1751
+   ],
+   "odds_a": null,
+   "odds_b": null,
+   "odds_source": "Tennis Explorer (přes veřejný datový feed; bookmaker neuveden)",
+   "odds_updated_at": "2026-12-31T05:20:40.994612+00:00",
+   "odds_age_hours": 1.488262988888889,
+   "odds_status": "Zdroj neobsahuje žádné platné kurzy.",
+   "market_p_a": null,
+   "market_p_b": null,
+   "market_overround": null,
+   "edge_a": null,
+   "edge_b": null
+  }
+ ],
  "settled": [
   {
    "date": "2026-12-20T15:30:00",
