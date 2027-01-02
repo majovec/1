@@ -1240,7 +1240,7 @@ atp|2027-01-04|Adrian Mannarino|Facundo Diaz Acosta,2027-01-04 05:00:00,atp,Adri
 atp|2027-01-04|Brandon Nakashima|James Duckworth,2027-01-04 05:00:00,atp,James Duckworth,Brandon Nakashima,0.23156611129727683,Hard,2027-01-01 07:14:46.159959
 atp|2027-01-04|Alex de Minaur|Thiago Agustin Tirante,2027-01-04 05:00:00,atp,Alex de Minaur,Thiago Agustin Tirante,0.7219023588157787,Hard,2027-01-01 07:14:46.159959
 wta|2027-01-04|Adolfo Daniel Vallejo|Alexander Zverev,2027-01-04 05:00:00,wta,Adolfo Daniel Vallejo,Alexander Zverev,0.08810483948013037,Hard,2027-01-01 07:14:46.159959
-wta|2027-01-04|Nuno Borges|Sebastian Baez,2027-01-04 05:00:00,wta,Sebastian Baez,Nuno Borges,0.34218512403924833,Hard,2027-01-01 07:14:46.159959
+wta|2027-01-04|Nuno Borges|Sebastian Baez,2027-01-04 05:00:00,wta,Sebastian Baez,Nuno Borges,0.3421851240392485,Hard,2027-01-01 07:14:46.159959
 wta|2027-01-04|Alexei Popyrin|Taylor Fritz,2027-01-04 05:00:00,wta,Alexei Popyrin,Taylor Fritz,0.16643141928675478,Hard,2027-01-01 07:14:46.159959
 wta|2027-01-04|Daniil Medvedev|Denis Shapovalov,2027-01-04 05:00:00,wta,Daniil Medvedev,Denis Shapovalov,0.8672884993374589,Hard,2027-01-01 07:14:46.159959
 wta|2027-01-04|Ignacio Buse|Ugo Humbert,2027-01-04 05:00:00,wta,Ignacio Buse,Ugo Humbert,0.38212683284901394,Hard,2027-01-01 07:14:46.159959
@@ -1248,7 +1248,7 @@ wta|2027-01-04|Arthur Rinderknech|Quentin Halys,2027-01-04 05:00:00,wta,Arthur R
 wta|2027-01-04|Diego Dedura|Jaime Faria,2027-01-04 05:00:00,wta,Jaime Faria,Diego Dedura,0.8826967283587924,Hard,2027-01-01 07:14:46.159959
 wta|2027-01-04|Learner Tien|Tomas Machac,2027-01-04 05:00:00,wta,Learner Tien,Tomas Machac,0.6860279607091546,Hard,2027-01-01 07:14:46.159959
 wta|2027-01-04|Adrian Mannarino|Facundo Diaz Acosta,2027-01-04 05:00:00,wta,Adrian Mannarino,Facundo Diaz Acosta,0.6791467636858974,Hard,2027-01-01 07:14:46.159959
-wta|2027-01-04|Brandon Nakashima|James Duckworth,2027-01-04 05:00:00,wta,James Duckworth,Brandon Nakashima,0.15125334241160343,Hard,2027-01-01 07:14:46.159959
+wta|2027-01-04|Brandon Nakashima|James Duckworth,2027-01-04 05:00:00,wta,James Duckworth,Brandon Nakashima,0.1512533424116035,Hard,2027-01-01 07:14:46.159959
 wta|2027-01-04|Alex de Minaur|Thiago Agustin Tirante,2027-01-04 05:00:00,wta,Alex de Minaur,Thiago Agustin Tirante,0.5957237046671092,Hard,2027-01-01 07:14:46.159959
 atp|2027-01-02|Stefano Travaglia|Toby Samuel,2027-01-02 00:00:00,atp,Stefano Travaglia,Toby Samuel,0.23116901462561065,Hard,2027-01-01 17:35:46.934755
 atp|2027-01-02|Henrique Rocha|SoonWoo Kwon,2027-01-02 00:00:00,atp,Henrique Rocha,SoonWoo Kwon,0.3618018026231186,Hard,2027-01-01 17:35:46.934755
@@ -1278,5 +1278,41 @@ atp|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,2027-01-04 05:00:00,atp,Sara Be
 wta|2027-01-04|Peyton Stearns|Zeynep Sonmez,2027-01-04 05:00:00,wta,Zeynep Sonmez,Peyton Stearns,0.5399469373615382,Hard,2027-01-01 17:35:46.934755
 wta|2027-01-04|Katie Boulter|Tatjana Maria,2027-01-04 05:00:00,wta,Katie Boulter,Tatjana Maria,0.5150236162726224,Hard,2027-01-01 17:35:46.934755
 wta|2027-01-04|Ann Li|Liudmila Samsonova,2027-01-04 05:00:00,wta,Liudmila Samsonova,Ann Li,0.3438683410082024,Hard,2027-01-01 17:35:46.934755
-wta|2027-01-04|Anhelina Kalinina|Jasmine Paolini,2027-01-04 05:00:00,wta,Anhelina Kalinina,Jasmine Paolini,0.3887917693319537,Hard,2027-01-01 17:35:46.934755
+wta|2027-01-04|Anhelina Kalinina|Jasmine Paolini,2027-01-04 05:00:00,wta,Anhelina Kalinina,Jasmine Paolini,0.3887917693319536,Hard,2027-01-01 17:35:46.934755
 wta|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,2027-01-04 05:00:00,wta,Sara Bejlek,Ekaterina Alexandrova,0.44522089294584255,Hard,2027-01-01 17:35:46.934755
+atp|2027-01-02|Elizabeth Mandlik|Yeonwoo Ku,2027-01-02 22:00:00,atp,Elizabeth Mandlik,Yeonwoo Ku,0.2602133243505581,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-02|Anna Siskova|Mary Stoiana,2027-01-02 22:00:00,atp,Anna Siskova,Mary Stoiana,0.3390320358528306,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-02|Guiomar Maristany Zuleta De Reales|Mai Hontama,2027-01-02 22:00:00,atp,Mai Hontama,Guiomar Maristany Zuleta De Reales,0.4474413276557531,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-02|Elizabeth Mandlik|Yeonwoo Ku,2027-01-02 22:00:00,wta,Elizabeth Mandlik,Yeonwoo Ku,0.5319608536380463,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-02|Anna Siskova|Mary Stoiana,2027-01-02 22:00:00,wta,Anna Siskova,Mary Stoiana,0.21598733241602508,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-02|Guiomar Maristany Zuleta De Reales|Mai Hontama,2027-01-02 22:00:00,wta,Mai Hontama,Guiomar Maristany Zuleta De Reales,0.327632665134893,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-02|Caroline Dolehide|Oksana Selekhmeteva,2027-01-02 23:30:00,atp,Caroline Dolehide,Oksana Selekhmeteva,0.2831846642287473,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-02|Aishi Das|Lisa Pigato,2027-01-02 23:30:00,atp,Aishi Das,Lisa Pigato,0.6169907534174286,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-02|Caroline Dolehide|Oksana Selekhmeteva,2027-01-02 23:30:00,wta,Caroline Dolehide,Oksana Selekhmeteva,0.42834315673805173,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-02|Aishi Das|Lisa Pigato,2027-01-02 23:30:00,wta,Aishi Das,Lisa Pigato,0.32454929501740076,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-03|Diego Dedura|Jaime Faria,2027-01-03 04:00:00,atp,Jaime Faria,Diego Dedura,0.7972377285081856,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-03|Diego Dedura|Jaime Faria,2027-01-03 04:00:00,wta,Jaime Faria,Diego Dedura,0.8826967283587924,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-03|Bu Yunchaokete|Stefano Travaglia,2027-01-03 05:00:00,atp,Bu Yunchaokete,Stefano Travaglia,0.6313298337149621,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-03|Henrique Rocha|Max Purcell,2027-01-03 05:00:00,atp,Henrique Rocha,Max Purcell,0.4036469318041637,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-03|Bu Yunchaokete|Stefano Travaglia,2027-01-03 05:00:00,wta,Bu Yunchaokete,Stefano Travaglia,0.5553004154748756,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-03|Henrique Rocha|Max Purcell,2027-01-03 05:00:00,wta,Henrique Rocha,Max Purcell,0.44527873584527383,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,2027-01-04 05:00:00,atp,Lanlana Tararudee,Kaitlin Quevedo,0.48081266224827657,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Darja Vidmanova|Sinja Kraus,2027-01-04 05:00:00,atp,Darja Vidmanova,Sinja Kraus,0.20484459538960348,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Camila Osorio|Catherine McNally,2027-01-04 05:00:00,atp,Camila Osorio,Catherine McNally,0.4101370694172961,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Antonia Ruzic|Tereza Valentova,2027-01-04 05:00:00,atp,Tereza Valentova,Antonia Ruzic,0.6410921557521547,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Anna Blinkova|Sloane Stephens,2027-01-04 05:00:00,atp,Anna Blinkova,Sloane Stephens,0.2753430676845675,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Julieta Pareja|Wang Xinyu,2027-01-04 05:00:00,atp,Julieta Pareja,Wang Xinyu,0.47946356738058116,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Bianca Andreescu|Elina Svitolina,2027-01-04 05:00:00,atp,Bianca Andreescu,Elina Svitolina,0.08578598552222652,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Magda Linette|Wang Xiyu,2027-01-04 05:00:00,atp,Wang Xiyu,Magda Linette,0.6648969906769105,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Claire Liu|Iva Jovic,2027-01-04 05:00:00,atp,Iva Jovic,Claire Liu,0.848609100333525,Hard,2027-01-02 06:45:52.827320
+atp|2027-01-04|Katie Volynets|Sofia Kenin,2027-01-04 05:00:00,atp,Sofia Kenin,Katie Volynets,0.2558510357609247,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,2027-01-04 05:00:00,wta,Lanlana Tararudee,Kaitlin Quevedo,0.47464367079952174,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Darja Vidmanova|Sinja Kraus,2027-01-04 05:00:00,wta,Darja Vidmanova,Sinja Kraus,0.42157904547442365,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Camila Osorio|Catherine McNally,2027-01-04 05:00:00,wta,Camila Osorio,Catherine McNally,0.3810017271521586,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Antonia Ruzic|Tereza Valentova,2027-01-04 05:00:00,wta,Tereza Valentova,Antonia Ruzic,0.6733764703709615,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Anna Blinkova|Sloane Stephens,2027-01-04 05:00:00,wta,Anna Blinkova,Sloane Stephens,0.5515276339151973,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Julieta Pareja|Wang Xinyu,2027-01-04 05:00:00,wta,Julieta Pareja,Wang Xinyu,0.3871763674426164,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Bianca Andreescu|Elina Svitolina,2027-01-04 05:00:00,wta,Bianca Andreescu,Elina Svitolina,0.2969520924573689,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Magda Linette|Wang Xiyu,2027-01-04 05:00:00,wta,Wang Xiyu,Magda Linette,0.5324550817777779,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Claire Liu|Iva Jovic,2027-01-04 05:00:00,wta,Iva Jovic,Claire Liu,0.6498071728870043,Hard,2027-01-02 06:45:52.827320
+wta|2027-01-04|Katie Volynets|Sofia Kenin,2027-01-04 05:00:00,wta,Sofia Kenin,Katie Volynets,0.12574642884219062,Hard,2027-01-02 06:45:52.827320
